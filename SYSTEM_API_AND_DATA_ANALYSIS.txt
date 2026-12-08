@@ -1,0 +1,360 @@
+PHARMACY DECISION SUPPORT SYSTEM
+API, DATABASE METHODS, DATA CLEANING, AND DATA ANALYSIS
+
+Course context: Database Management and Analysis
+Project type: Multi-branch pharmacy, warehouse, inventory, sales, and decision-support desktop application
+
+1. SYSTEM OVERVIEW
+
+The system is a Python desktop application for managing pharmacy branches, medicines,
+warehouse stock, branch stock, suppliers, users, sales, receipts, transfers, and reports.
+The user interface is built with PyQt6. Data is stored in MongoDB as document-oriented
+records. Analysis is performed with Python aggregation logic and PySpark MLlib FP-Growth.
+
+The main data flow is:
+
+    PyQt6 user interface
+        -> service modules
+        -> PyMongo database API
+        -> MongoDB collections
+        -> analysis preprocessing
+        -> Python summaries and PySpark MLlib FP-Growth
+        -> PyQt6 dashboard and reports
+
+The system does not expose a separate REST or HTTP API. Its application API is the set of
+Python service functions, MongoDB/PyMongo operations, and PySpark analysis functions.
+
+2. APIs AND TECHNOLOGIES USED
+
+2.1 PyMongo and MongoDB API
+
+The database connection is implemented in database/mongo_connection.py.
+
+- MongoClient connects to MongoDB.
+- get_database() returns the shared pharmacy_decision_support database.
+- close_database() closes the database client.
+- The connection URI can be configured with PHARMACY_MONGODB_URI.
+- The database name can be configured with PHARMACY_DATABASE_NAME.
+- The default URI is mongodb://localhost:27017.
+
+Important PyMongo methods used by the services include:
+
+- find() and find_one() for reading documents.
+- insert_one() and insert_many() for creating records.
+- update_one() and update_many() for modifying records.
+- delete_one() and delete_many() for deleting records.
+- find_one_and_update() for atomic counters and sequence generation.
+- create_index() for query performance and uniqueness constraints.
+- sort(), projection, query filters, and batch_size() for controlled data retrieval.
+
+MongoDB collections include:
+
+- medicines and medicine_categories
+- branches and users
+- warehouse_stock and branch_stock
+- warehouse_receipts and warehouse_receipt_items
+- suppliers and restock_requests
+- sales_records
+- stock_transfers and stock_transfer_items
+- branch_medicine_settings and counters
+
+2.2 PySpark and Spark MLlib API
+
+The analysis engine is modules/spark_analysis_service.py.
+
+- SparkSession.builder creates a local Spark session.
+- PySpark runs in local mode, normally local[2].
+- pyspark.ml.fpm.FPGrowth implements frequent itemset mining and association rules.
+- createDataFrame() converts prepared transaction rows into a Spark DataFrame.
+- repartition() distributes the transaction data for processing.
+- FPGrowth(...).fit(baskets) trains the frequent-pattern model.
+- model.freqItemsets returns frequent itemsets and their frequencies.
+- model.associationRules returns association rules.
+- orderBy() sorts rules by lift and confidence.
+- collect() brings the final small result set back to Python.
+- stop_spark_session() stops the Spark session when required.
+
+PySpark is started on demand by the analysis page. This prevents ordinary sales and
+inventory screens from paying the cost of starting Spark.
+
+2.3 PyQt6 API
+
+PyQt6 provides the graphical user interface and event-driven application behavior.
+QApplication starts the desktop event loop. The UI windows call service functions when
+the user loads data, completes a sale, requests a report, or starts analysis.
+
+Other installed libraries support specific features:
+
+- bcrypt: password hashing and password verification.
+- Plotly: charts and interactive visualizations.
+- Folium and PyQt6-WebEngine: map display and embedded web content.
+- bson.json_util: MongoDB Extended JSON export for generated sales data.
+
+3. IMPORTANT APPLICATION METHODS
+
+3.1 Database and indexing methods
+
+- create_medicine_indexes(): creates unique IDs, unique medicine codes, category
+  indexes, and a text index for medicine name, generic name, and code.
+- create_sales_indexes(): indexes sales IDs, invoice numbers, branch/date, medicine/date,
+  and cashier/date searches.
+- create_warehouse_indexes(): indexes receipts, receipt items, warehouse stock, batches,
+  and restock requests.
+- create_analysis_indexes(): indexes completed sales by status, branch, date, and medicine.
+- Other service modules provide equivalent index creation functions for branches, users,
+  suppliers, inventory, and stock transfers.
+
+3.2 Medicine and master-data methods
+
+- get_categories(), add_category()
+- get_medicines(), get_medicine_by_id(), get_active_medicines()
+- add_medicine(), update_medicine()
+- get_suppliers(), add_supplier(), update_supplier()
+- get_all_branches(), get_active_branches(), add_branch(), update_branch()
+- get_users(), add_user(), update_user(), delete_user()
+
+3.3 Sales and inventory methods
+
+- search_sale_medicines(): searches active medicine batches with usable quantity and price.
+- complete_sale(): validates and records a sale, calculates totals, and updates stock.
+- get_sales_records(), get_sale_details(), get_invoice_records(): retrieve sales history.
+- get_warehouse_inventory(), get_inventory_summary(): summarize warehouse stock.
+- get_branch_inventory(), get_branch_inventory_summary(): summarize branch stock.
+- create_stock_transfer(): creates a transfer between warehouse or branches.
+- get_restock_plan(), create_restock_request(), get_restock_requests(): support
+  replenishment decisions.
+
+3.4 Reporting and analysis methods
+
+- get_sales_report(): filters completed sales by date and optionally by branch.
+- get_branch_inventory_report(): groups branch stock and assigns stock-status labels.
+- get_warehouse_inventory_report(): calculates stock value and expiry status.
+- get_receipt_history_report(): reports received quantities and purchase values.
+- get_transfer_report(): reports stock movements.
+- get_expiry_report(): identifies expired and near-expiry inventory.
+- get_decision_summary_report(): summarizes inventory decision results.
+- get_analysis_dashboard(): returns sales totals, rankings, category sales, branch sales,
+  and daily or monthly trends.
+- get_sales_overview(): calculates the sales overview without starting Spark.
+- get_fp_growth_analysis(): calculates fast frequent medicine-pair rules.
+- get_apriori_rules(): compatibility method name; it actually uses Spark FP-Growth.
+
+4. DATA CLEANING AND PREPROCESSING
+
+The system applies data cleaning before storing records and before analysis. The purpose
+is to improve validity, consistency, completeness, and analytical accuracy.
+
+4.1 Text cleaning and standardization
+
+- _clean_text() converts None to an empty string and removes leading/trailing spaces.
+- Medicine names, codes, categories, and other text fields are stripped before use.
+- _normalize_prefix() converts prefixes to uppercase and removes non-alphanumeric
+  characters.
+- The photo import script uses normalize_name() to make database medicine names and
+  image filenames comparable. It lowercases text, removes file extensions, replaces
+  slash/plus separators, inserts missing spaces between letters and numbers, removes
+  special characters, and collapses repeated spaces.
+
+4.2 Type conversion and invalid-value handling
+
+- _to_int() and _integer() safely convert values to integers and use a default when
+  conversion fails.
+- _to_float() and _number() safely convert numeric values.
+- Decimal is used for money input in the sales service, with two decimal places and
+  ROUND_HALF_UP rounding.
+- Invalid numbers do not silently become valid business values; validation functions
+  return an error for invalid required fields.
+- Quantities are constrained to non-negative values during analysis.
+- Positive quantity and positive price are required for usable inventory and sales rows.
+
+4.3 Date and time normalization
+
+- _normalise_date() accepts date, datetime, YYYY-MM-DD, DD-MM-YYYY, and DD/MM/YYYY.
+- _normalise_datetime() accepts Python date/datetime values and ISO date strings.
+- Values are converted to a consistent datetime representation for MongoDB queries.
+- Sales filtering uses an inclusive start date and an exclusive next-day end boundary,
+  avoiding errors caused by time components.
+- UTC is used for database date comparisons.
+
+4.4 Validation and integrity rules
+
+- Required medicine fields are checked before insertion or update.
+- Medicine status is restricted to Active or Inactive.
+- Categories, medicine IDs, codes, receipt IDs, stock IDs, and invoice IDs use unique
+  indexes where appropriate.
+- DuplicateKeyError is handled by service methods.
+- Atomic counters use find_one_and_update() with $inc and upsert to generate IDs safely.
+- Completed sales only are included in analysis.
+- Missing sale dates are excluded from analytical rows.
+- Missing or invalid item lists can be converted from legacy line-record fields into a
+  standard one-item list.
+- Duplicate medicine items in a basket are removed with set() before association analysis.
+- A transaction key combines branch_id and invoice_number so identical invoice numbers
+  from different branches are not incorrectly merged.
+- Missing category names are assigned the label Uncategorized.
+- Missing or unusable photo matches are recorded as unmatched instead of creating bad data.
+
+4.5 Business-rule filtering
+
+The system also performs domain-specific cleaning:
+
+- Inactive branches and medicines are excluded from active selection lists.
+- Expired stock is excluded from sale search.
+- Stock with quantity_available <= 0 or selling_price <= 0 is excluded from sale search.
+- Inventory quantities below zero are treated as zero in reports.
+- Invalid or missing medicine/branch lookups are skipped from report output.
+- Expiry is classified as Expired, Near Expiry, or Valid.
+- Stock is classified as Out of Stock, Low Stock, Near Minimum, Normal, or Not Set.
+
+5. DATA ANALYSIS METHODS
+
+5.1 Descriptive analysis
+
+The dashboard calculates:
+
+- Total revenue
+- Total number of invoices
+- Units sold
+- Average invoice value
+- Top medicines by quantity, revenue, and invoice count
+- Revenue and quantity by medicine category
+- Revenue and invoice count by branch
+- Highest-revenue branch
+- Daily sales for shorter periods
+- Monthly sales for periods longer than 45 days
+
+The overview is computed using dictionaries, defaultdict, sorting, grouping, counting,
+and one local pass over prepared rows. This avoids launching multiple Spark jobs for
+small grouped dashboard results.
+
+5.2 Inventory analysis
+
+Inventory reports use grouping by branch_id and medicine_id. They calculate:
+
+- Total quantity per medicine and branch
+- Stock value = quantity * selling price or purchase price
+- Minimum-stock comparisons
+- Low-stock counts
+- Expiry risk
+- Restock and transfer decision information
+
+5.3 Association-rule mining
+
+Each completed invoice becomes a transaction basket containing unique medicine keys.
+A medicine key combines medicine_id, medicine_code, and medicine_name to reduce ambiguity.
+
+The system supports two related implementations:
+
+A. Fast frequent-pair analysis
+
+_analyse_frequent_pairs() counts individual medicine occurrences and medicine-pair
+occurrences directly in Python. It generates one-to-one rules in both directions, such as:
+
+    Medicine A -> Medicine B
+    Medicine B -> Medicine A
+
+B. PySpark MLlib FP-Growth
+
+_analyse_fp_growth() creates a Spark DataFrame with invoice_number and items, trains
+FPGrowth, reads frequent itemsets, and reads associationRules. The UI restricts the
+returned displayed rules to one-item antecedents and one-item consequents, while the
+underlying algorithm can discover larger itemsets.
+
+6. DATA-MINING CONCEPTS AND FORMULAS
+
+6.1 Transaction database
+
+A sales invoice is treated as one transaction. The medicines purchased in that invoice
+are the items in the transaction. This is the standard market-basket-analysis model.
+
+6.2 Frequent itemset
+
+An itemset is frequent when its support is at least the configured minimum support.
+
+    support(A) = count(transactions containing A) / total transactions
+
+For a pair:
+
+    support(A,B) = count(transactions containing both A and B) / total transactions
+
+6.3 Association rule
+
+A rule has an antecedent and consequent, for example A -> B. It describes a purchasing
+relationship, not proof that A causes B.
+
+6.4 Confidence
+
+    confidence(A -> B) = support(A,B) / support(A)
+
+Confidence estimates how often B appears in transactions that contain A.
+
+6.5 Lift
+
+    lift(A -> B) = support(A,B) / (support(A) * support(B))
+
+Interpretation:
+
+- Lift greater than 1: A and B occur together more often than expected independently.
+- Lift equal to 1: the relationship is approximately independent.
+- Lift less than 1: the pair occurs together less often than expected.
+
+The application labels rules with high lift and confidence as strong bundle opportunities,
+rules with lift above 1 as cross-selling candidates, and weaker repeated pairs accordingly.
+
+6.6 FP-Growth
+
+FP-Growth finds frequent itemsets without generating every candidate itemset in the same
+way as classical Apriori. It compresses transaction information into an FP-tree and then
+uses the frequent patterns to produce association rules. The project retains the name
+get_apriori_rules() for backward compatibility, but the active implementation is
+PySpark MLlib FP-Growth.
+
+6.7 Threshold selection
+
+If the user does not supply thresholds, the system automatically selects minimum support
+based on transaction count and uses a default minimum confidence of 0.20. User-provided
+support is limited to the range 0.000001 through 1.0, and confidence is limited to 0.0
+through 1.0.
+
+7. PERFORMANCE AND DATABASE DESIGN CONCEPTS
+
+- Indexing improves filtering and lookup performance for sales, dates, branches,
+  medicines, invoices, and stock.
+- Projection limits fields returned from MongoDB and reduces data transfer.
+- batch_size(2000) controls large sales-record reads.
+- Caching stores dashboard and frequent-pair results for up to 300 seconds.
+- Cache invalidation uses a lightweight sales-record version based on document count and
+  the latest MongoDB document ID.
+- Aggregation and grouping reduce repeated database work.
+- Spark is used for the expensive pattern-mining workload, while simple summaries use a
+  faster local pass.
+- Branch ID is part of the transaction identity, preserving data correctness in a
+  multi-branch database.
+
+8. LIMITATIONS AND INTERPRETATION
+
+- Association rules show correlation and co-occurrence, not causation.
+- Sales analysis depends on completed and correctly recorded invoices.
+- Missing or incorrectly named medicine fields may reduce matching and rule quality.
+- The dashboard's displayed FP-Growth rules are one-to-one rules even though FP-Growth
+  can discover larger itemsets.
+- The fast frequent-pair view is an optimized pair analysis and is not a complete
+  replacement for every possible FP-Growth rule.
+- Recommendations should be reviewed by pharmacy managers and should not replace
+  clinical judgment or medicine-safety controls.
+
+9. SOURCE FILES FOR VERIFICATION
+
+- main.py: PyQt6 application startup.
+- requirements.txt: external Python packages.
+- database/mongo_connection.py: MongoDB/PyMongo connection API.
+- modules/spark_analysis_service.py: preprocessing, dashboard analytics, FP-Growth,
+  support, confidence, lift, caching, and analysis indexes.
+- modules/apriori_analysis.py: backward-compatible exports for the analysis engine.
+- modules/report_service.py: report queries and inventory/sales summaries.
+- modules/medicine_service.py: medicine validation, cleaning, CRUD, and indexes.
+- modules/sales_service.py: sale validation, money normalization, sales recording, and
+  stock-aware medicine search.
+- scripts/generate_big_sales.py: reproducible synthetic sales-data generation.
+- scripts/import_medicine_photos.py: filename normalization and photo-data import.
+- README_BIG_DATA.md: PySpark setup and large-data workflow.

@@ -1,0 +1,6 @@
+PyQt6>=6.7,<7
+PyQt6-WebEngine>=6.7,<7
+pymongo>=4.8,<5
+pyspark>=4.0,<5
+bcrypt>=4.1,<5
+folium>=0.19,<1

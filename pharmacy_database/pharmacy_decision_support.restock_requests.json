@@ -1,0 +1,31 @@
+[{
+  "_id": {
+    "$oid": "6a72b058231e8c29cd4828bf"
+  },
+  "restock_request_id": 1,
+  "request_no": "RR000001",
+  "medicine_id": 48,
+  "medicine_code": "DB0008",
+  "medicine_name": "Pioglitazone 15 mg",
+  "unit": "Tablet",
+  "branch_id": 1,
+  "branch_code": "BR001",
+  "branch_name": "Yangon",
+  "supplier_id": 2,
+  "supplier_name": "ABC",
+  "requested_quantity": 36,
+  "reason": "Current quantity is at or below minimum stock",
+  "requested_by": "manager",
+  "status": "Received",
+  "created_at": {
+    "$date": "2026-08-05T03:39:04.787Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  },
+  "fulfilled_receipt_id": 3,
+  "fulfilled_receipt_no": "WR000003",
+  "received_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  }
+}]

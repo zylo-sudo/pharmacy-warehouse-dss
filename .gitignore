@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python byte-compiled & cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging & distribution
+build/
+dist/
+*.egg-info/
+
+# Spark runtime & local logs
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Generated exports & large datasets
+*.jsonl
+*.csv
+*.xlsx
+
+# IDE & OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z

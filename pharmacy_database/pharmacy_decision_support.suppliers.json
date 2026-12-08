@@ -1,0 +1,76 @@
+[{
+  "_id": {
+    "$oid": "6a60e96e7568693c04cb7eef"
+  },
+  "supplier_id": 1,
+  "supplier_code": "SUP001",
+  "supplier_name": "Good",
+  "contact_person": "U Aung",
+  "phone": "09765499143",
+  "email": "Good@gmail.com",
+  "address": "yangon",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-22T16:01:50.625Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-22T16:01:50.625Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a630db40ba48f52af596541"
+  },
+  "supplier_id": 2,
+  "supplier_code": "SUP002",
+  "supplier_name": "ABC",
+  "contact_person": "U Kyaw Tun",
+  "phone": "09765321298",
+  "email": "ABC@gmail.com",
+  "address": "Yangon",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T07:01:08.802Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T07:01:08.802Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733f761271a4f951a26cf7"
+  },
+  "supplier_id": 3,
+  "supplier_code": "SUP003",
+  "supplier_name": "Brighter",
+  "contact_person": "Daw Khin Oo",
+  "phone": "09654321788",
+  "email": "Brighter@gmail.com",
+  "address": "yangon",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-08-05T13:49:42.526Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:49:42.526Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740c71ab320804d14621d0"
+  },
+  "supplier_id": 4,
+  "supplier_code": "SUP004",
+  "supplier_name": "CDE",
+  "contact_person": "shwe yi",
+  "phone": "0921562389",
+  "email": "cdecompany@gmail.com",
+  "address": "yangon",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-08-06T04:24:17.348Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:24:17.348Z"
+  }
+}]

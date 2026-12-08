@@ -1,0 +1,240 @@
+[{
+  "_id": {
+    "$oid": "6a67933e5b0d1366bbd7f284"
+  },
+  "receipt_id": 1,
+  "receipt_no": "WR000001",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-07-27T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "total_amount": 3000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-07-27T17:19:58.134Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-27T17:19:58.134Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a709ccc6a053ddbb590281f"
+  },
+  "receipt_id": 2,
+  "receipt_no": "WR000002",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-03T00:00:00.000Z"
+  },
+  "supplier_invoice_no": "INV-0002",
+  "notes": null,
+  "total_amount": 2000000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-03T13:51:08.021Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-03T13:51:08.021Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b0b6231e8c29cd4828c0"
+  },
+  "receipt_id": 3,
+  "receipt_no": "WR000003",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-05T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": "Restock request RR000001 for Yangon. Reason: Current quantity is at or below minimum stock",
+  "restock_request_id": 1,
+  "total_amount": 18000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b76f8e19f802c658ad07"
+  },
+  "receipt_id": 4,
+  "receipt_no": "WR000004",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-05T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 1200000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-05T04:09:19.904Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T04:09:19.904Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b7b28e19f802c658ad0a"
+  },
+  "receipt_id": 5,
+  "receipt_no": "WR000005",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-05T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 550000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-05T04:10:26.702Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T04:10:26.702Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733fb41271a4f951a26cf8"
+  },
+  "receipt_id": 6,
+  "receipt_no": "WR000006",
+  "supplier_id": 3,
+  "receipt_date": {
+    "$date": "2026-08-05T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 3000000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-05T13:50:44.455Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:50:44.455Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733fd21271a4f951a26cfb"
+  },
+  "receipt_id": 7,
+  "receipt_no": "WR000007",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-05T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 500000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-05T13:51:14.736Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:51:14.736Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a7340131271a4f951a26cfe"
+  },
+  "receipt_id": 8,
+  "receipt_no": "WR000008",
+  "supplier_id": 3,
+  "receipt_date": {
+    "$date": "2026-08-05T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 600000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-05T13:52:19.369Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:52:19.369Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740ccbab320804d14621d1"
+  },
+  "receipt_id": 9,
+  "receipt_no": "WR000009",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-06T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 600000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-06T04:25:47.951Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:25:47.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740d8fab320804d14621d4"
+  },
+  "receipt_id": 10,
+  "receipt_no": "WR000010",
+  "supplier_id": 2,
+  "receipt_date": {
+    "$date": "2026-08-06T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 600000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-06T04:29:03.102Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:29:03.102Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740f4fab320804d14621da"
+  },
+  "receipt_id": 11,
+  "receipt_no": "WR000011",
+  "supplier_id": 4,
+  "receipt_date": {
+    "$date": "2026-08-06T00:00:00.000Z"
+  },
+  "supplier_invoice_no": null,
+  "notes": null,
+  "restock_request_id": null,
+  "total_amount": 200000,
+  "status": "Completed",
+  "created_at": {
+    "$date": "2026-08-06T04:36:31.625Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:36:31.625Z"
+  }
+}]

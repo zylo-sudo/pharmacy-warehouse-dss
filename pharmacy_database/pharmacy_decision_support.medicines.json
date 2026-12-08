@@ -1,0 +1,1986 @@
+[{
+  "_id": {
+    "$oid": "a11ce0010000000000000001"
+  },
+  "medicine_id": 1,
+  "category_id": 1,
+  "medicine_code": "PR0001",
+  "batch_prefix": "PR",
+  "medicine_name": "Paracetamol 500 mg",
+  "generic_name": "Paracetamol",
+  "dosage_form": "Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000002"
+  },
+  "medicine_id": 2,
+  "category_id": 1,
+  "medicine_code": "PR0002",
+  "batch_prefix": "PR",
+  "medicine_name": "Paracetamol Syrup 120 mg/5 ml",
+  "generic_name": "Paracetamol",
+  "dosage_form": "Oral Suspension",
+  "strength": "120 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000003"
+  },
+  "medicine_id": 3,
+  "category_id": 1,
+  "medicine_code": "PR0003",
+  "batch_prefix": "PR",
+  "medicine_name": "Ibuprofen 200 mg",
+  "generic_name": "Ibuprofen",
+  "dosage_form": "Tablet",
+  "strength": "200 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000004"
+  },
+  "medicine_id": 4,
+  "category_id": 1,
+  "medicine_code": "PR0004",
+  "batch_prefix": "PR",
+  "medicine_name": "Ibuprofen Syrup 100 mg/5 ml",
+  "generic_name": "Ibuprofen",
+  "dosage_form": "Oral Suspension",
+  "strength": "100 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000005"
+  },
+  "medicine_id": 5,
+  "category_id": 1,
+  "medicine_code": "PR0005",
+  "batch_prefix": "PR",
+  "medicine_name": "Diclofenac 50 mg",
+  "generic_name": "Diclofenac Sodium",
+  "dosage_form": "Tablet",
+  "strength": "50 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000006"
+  },
+  "medicine_id": 6,
+  "category_id": 1,
+  "medicine_code": "PR0006",
+  "batch_prefix": "PR",
+  "medicine_name": "Diclofenac Gel 1%",
+  "generic_name": "Diclofenac Sodium",
+  "dosage_form": "Topical Gel",
+  "strength": "1%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000007"
+  },
+  "medicine_id": 7,
+  "category_id": 1,
+  "medicine_code": "PR0007",
+  "batch_prefix": "PR",
+  "medicine_name": "Mefenamic Acid 500 mg",
+  "generic_name": "Mefenamic Acid",
+  "dosage_form": "Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000008"
+  },
+  "medicine_id": 8,
+  "category_id": 1,
+  "medicine_code": "PR0008",
+  "batch_prefix": "PR",
+  "medicine_name": "Naproxen 250 mg",
+  "generic_name": "Naproxen",
+  "dosage_form": "Tablet",
+  "strength": "250 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000009"
+  },
+  "medicine_id": 9,
+  "category_id": 1,
+  "medicine_code": "PR0009",
+  "batch_prefix": "PR",
+  "medicine_name": "Aspirin 75 mg",
+  "generic_name": "Aspirin",
+  "dosage_form": "Tablet",
+  "strength": "75 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000000a"
+  },
+  "medicine_id": 10,
+  "category_id": 1,
+  "medicine_code": "PR0010",
+  "batch_prefix": "PR",
+  "medicine_name": "Tramadol 50 mg",
+  "generic_name": "Tramadol",
+  "dosage_form": "Capsule",
+  "strength": "50 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000000b"
+  },
+  "medicine_id": 11,
+  "category_id": 2,
+  "medicine_code": "AN0001",
+  "batch_prefix": "AN",
+  "medicine_name": "Amoxicillin 500 mg",
+  "generic_name": "Amoxicillin",
+  "dosage_form": "Capsule",
+  "strength": "500 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000000c"
+  },
+  "medicine_id": 12,
+  "category_id": 2,
+  "medicine_code": "AN0002",
+  "batch_prefix": "AN",
+  "medicine_name": "Amoxicillin Syrup 125 mg/5 ml",
+  "generic_name": "Amoxicillin",
+  "dosage_form": "Oral Suspension",
+  "strength": "125 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000000d"
+  },
+  "medicine_id": 13,
+  "category_id": 2,
+  "medicine_code": "AN0003",
+  "batch_prefix": "AN",
+  "medicine_name": "Co-amoxiclav 625 mg",
+  "generic_name": "Amoxicillin + Clavulanic Acid",
+  "dosage_form": "Tablet",
+  "strength": "500 mg + 125 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000000e"
+  },
+  "medicine_id": 14,
+  "category_id": 2,
+  "medicine_code": "AN0004",
+  "batch_prefix": "AN",
+  "medicine_name": "Azithromycin 500 mg",
+  "generic_name": "Azithromycin",
+  "dosage_form": "Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000000f"
+  },
+  "medicine_id": 15,
+  "category_id": 2,
+  "medicine_code": "AN0005",
+  "batch_prefix": "AN",
+  "medicine_name": "Cefixime 200 mg",
+  "generic_name": "Cefixime",
+  "dosage_form": "Tablet",
+  "strength": "200 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000010"
+  },
+  "medicine_id": 16,
+  "category_id": 2,
+  "medicine_code": "AN0006",
+  "batch_prefix": "AN",
+  "medicine_name": "Cephalexin 500 mg",
+  "generic_name": "Cephalexin",
+  "dosage_form": "Capsule",
+  "strength": "500 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000011"
+  },
+  "medicine_id": 17,
+  "category_id": 2,
+  "medicine_code": "AN0007",
+  "batch_prefix": "AN",
+  "medicine_name": "Ciprofloxacin 500 mg",
+  "generic_name": "Ciprofloxacin",
+  "dosage_form": "Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000012"
+  },
+  "medicine_id": 18,
+  "category_id": 2,
+  "medicine_code": "AN0008",
+  "batch_prefix": "AN",
+  "medicine_name": "Doxycycline 100 mg",
+  "generic_name": "Doxycycline",
+  "dosage_form": "Capsule",
+  "strength": "100 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000013"
+  },
+  "medicine_id": 19,
+  "category_id": 2,
+  "medicine_code": "AN0009",
+  "batch_prefix": "AN",
+  "medicine_name": "Metronidazole 400 mg",
+  "generic_name": "Metronidazole",
+  "dosage_form": "Tablet",
+  "strength": "400 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000014"
+  },
+  "medicine_id": 20,
+  "category_id": 2,
+  "medicine_code": "AN0010",
+  "batch_prefix": "AN",
+  "medicine_name": "Erythromycin 250 mg",
+  "generic_name": "Erythromycin",
+  "dosage_form": "Tablet",
+  "strength": "250 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000015"
+  },
+  "medicine_id": 21,
+  "category_id": 3,
+  "medicine_code": "DH0001",
+  "batch_prefix": "DH",
+  "medicine_name": "Omeprazole 20 mg",
+  "generic_name": "Omeprazole",
+  "dosage_form": "Capsule",
+  "strength": "20 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000016"
+  },
+  "medicine_id": 22,
+  "category_id": 3,
+  "medicine_code": "DH0002",
+  "batch_prefix": "DH",
+  "medicine_name": "Pantoprazole 40 mg",
+  "generic_name": "Pantoprazole",
+  "dosage_form": "Tablet",
+  "strength": "40 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000017"
+  },
+  "medicine_id": 23,
+  "category_id": 3,
+  "medicine_code": "DH0003",
+  "batch_prefix": "DH",
+  "medicine_name": "Famotidine 20 mg",
+  "generic_name": "Famotidine",
+  "dosage_form": "Tablet",
+  "strength": "20 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000018"
+  },
+  "medicine_id": 24,
+  "category_id": 3,
+  "medicine_code": "DH0004",
+  "batch_prefix": "DH",
+  "medicine_name": "Aluminium Hydroxide + Magnesium Hydroxide",
+  "generic_name": "Aluminium Hydroxide + Magnesium Hydroxide",
+  "dosage_form": "Oral Suspension",
+  "strength": "200 mg + 200 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000019"
+  },
+  "medicine_id": 25,
+  "category_id": 3,
+  "medicine_code": "DH0005",
+  "batch_prefix": "DH",
+  "medicine_name": "ORS Sachet",
+  "generic_name": "Oral Rehydration Salts",
+  "dosage_form": "Powder for Solution",
+  "strength": "WHO formula",
+  "unit": "Sachet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000001a"
+  },
+  "medicine_id": 26,
+  "category_id": 3,
+  "medicine_code": "DH0006",
+  "batch_prefix": "DH",
+  "medicine_name": "Domperidone 10 mg",
+  "generic_name": "Domperidone",
+  "dosage_form": "Tablet",
+  "strength": "10 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000001b"
+  },
+  "medicine_id": 27,
+  "category_id": 3,
+  "medicine_code": "DH0007",
+  "batch_prefix": "DH",
+  "medicine_name": "Ondansetron 4 mg",
+  "generic_name": "Ondansetron",
+  "dosage_form": "Tablet",
+  "strength": "4 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000001c"
+  },
+  "medicine_id": 28,
+  "category_id": 3,
+  "medicine_code": "DH0008",
+  "batch_prefix": "DH",
+  "medicine_name": "Loperamide 2 mg",
+  "generic_name": "Loperamide",
+  "dosage_form": "Capsule",
+  "strength": "2 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000001d"
+  },
+  "medicine_id": 29,
+  "category_id": 3,
+  "medicine_code": "DH0009",
+  "batch_prefix": "DH",
+  "medicine_name": "Bisacodyl 5 mg",
+  "generic_name": "Bisacodyl",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000001e"
+  },
+  "medicine_id": 30,
+  "category_id": 3,
+  "medicine_code": "DH0010",
+  "batch_prefix": "DH",
+  "medicine_name": "Simethicone 40 mg",
+  "generic_name": "Simethicone",
+  "dosage_form": "Chewable Tablet",
+  "strength": "40 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000001f"
+  },
+  "medicine_id": 31,
+  "category_id": 4,
+  "medicine_code": "HB0001",
+  "batch_prefix": "HB",
+  "medicine_name": "Amlodipine 5 mg",
+  "generic_name": "Amlodipine",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000020"
+  },
+  "medicine_id": 32,
+  "category_id": 4,
+  "medicine_code": "HB0002",
+  "batch_prefix": "HB",
+  "medicine_name": "Amlodipine 10 mg",
+  "generic_name": "Amlodipine",
+  "dosage_form": "Tablet",
+  "strength": "10 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000021"
+  },
+  "medicine_id": 33,
+  "category_id": 4,
+  "medicine_code": "HB0003",
+  "batch_prefix": "HB",
+  "medicine_name": "Losartan 50 mg",
+  "generic_name": "Losartan",
+  "dosage_form": "Tablet",
+  "strength": "50 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000022"
+  },
+  "medicine_id": 34,
+  "category_id": 4,
+  "medicine_code": "HB0004",
+  "batch_prefix": "HB",
+  "medicine_name": "Enalapril 5 mg",
+  "generic_name": "Enalapril",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000023"
+  },
+  "medicine_id": 35,
+  "category_id": 4,
+  "medicine_code": "HB0005",
+  "batch_prefix": "HB",
+  "medicine_name": "Atenolol 50 mg",
+  "generic_name": "Atenolol",
+  "dosage_form": "Tablet",
+  "strength": "50 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000024"
+  },
+  "medicine_id": 36,
+  "category_id": 4,
+  "medicine_code": "HB0006",
+  "batch_prefix": "HB",
+  "medicine_name": "Metoprolol 50 mg",
+  "generic_name": "Metoprolol",
+  "dosage_form": "Tablet",
+  "strength": "50 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000025"
+  },
+  "medicine_id": 37,
+  "category_id": 4,
+  "medicine_code": "HB0007",
+  "batch_prefix": "HB",
+  "medicine_name": "Hydrochlorothiazide 25 mg",
+  "generic_name": "Hydrochlorothiazide",
+  "dosage_form": "Tablet",
+  "strength": "25 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000026"
+  },
+  "medicine_id": 38,
+  "category_id": 4,
+  "medicine_code": "HB0008",
+  "batch_prefix": "HB",
+  "medicine_name": "Furosemide 40 mg",
+  "generic_name": "Furosemide",
+  "dosage_form": "Tablet",
+  "strength": "40 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000027"
+  },
+  "medicine_id": 39,
+  "category_id": 4,
+  "medicine_code": "HB0009",
+  "batch_prefix": "HB",
+  "medicine_name": "Clopidogrel 75 mg",
+  "generic_name": "Clopidogrel",
+  "dosage_form": "Tablet",
+  "strength": "75 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000028"
+  },
+  "medicine_id": 40,
+  "category_id": 4,
+  "medicine_code": "HB0010",
+  "batch_prefix": "HB",
+  "medicine_name": "Atorvastatin 20 mg",
+  "generic_name": "Atorvastatin",
+  "dosage_form": "Tablet",
+  "strength": "20 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000029"
+  },
+  "medicine_id": 41,
+  "category_id": 5,
+  "medicine_code": "DB0001",
+  "batch_prefix": "DB",
+  "medicine_name": "Metformin 500 mg",
+  "generic_name": "Metformin",
+  "dosage_form": "Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000002a"
+  },
+  "medicine_id": 42,
+  "category_id": 5,
+  "medicine_code": "DB0002",
+  "batch_prefix": "DB",
+  "medicine_name": "Metformin 850 mg",
+  "generic_name": "Metformin",
+  "dosage_form": "Tablet",
+  "strength": "850 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000002b"
+  },
+  "medicine_id": 43,
+  "category_id": 5,
+  "medicine_code": "DB0003",
+  "batch_prefix": "DB",
+  "medicine_name": "Gliclazide 80 mg",
+  "generic_name": "Gliclazide",
+  "dosage_form": "Tablet",
+  "strength": "80 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000002c"
+  },
+  "medicine_id": 44,
+  "category_id": 5,
+  "medicine_code": "DB0004",
+  "batch_prefix": "DB",
+  "medicine_name": "Gliclazide MR 30 mg",
+  "generic_name": "Gliclazide",
+  "dosage_form": "Modified-release Tablet",
+  "strength": "30 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000002d"
+  },
+  "medicine_id": 45,
+  "category_id": 5,
+  "medicine_code": "DB0005",
+  "batch_prefix": "DB",
+  "medicine_name": "Glimepiride 2 mg",
+  "generic_name": "Glimepiride",
+  "dosage_form": "Tablet",
+  "strength": "2 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000002e"
+  },
+  "medicine_id": 46,
+  "category_id": 5,
+  "medicine_code": "DB0006",
+  "batch_prefix": "DB",
+  "medicine_name": "Sitagliptin 100 mg",
+  "generic_name": "Sitagliptin",
+  "dosage_form": "Tablet",
+  "strength": "100 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000002f"
+  },
+  "medicine_id": 47,
+  "category_id": 5,
+  "medicine_code": "DB0007",
+  "batch_prefix": "DB",
+  "medicine_name": "Empagliflozin 10 mg",
+  "generic_name": "Empagliflozin",
+  "dosage_form": "Tablet",
+  "strength": "10 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000030"
+  },
+  "medicine_id": 48,
+  "category_id": 5,
+  "medicine_code": "DB0008",
+  "batch_prefix": "DB",
+  "medicine_name": "Pioglitazone 15 mg",
+  "generic_name": "Pioglitazone",
+  "dosage_form": "Tablet",
+  "strength": "15 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000031"
+  },
+  "medicine_id": 49,
+  "category_id": 5,
+  "medicine_code": "DB0009",
+  "batch_prefix": "DB",
+  "medicine_name": "Human Insulin Regular 100 IU/ml",
+  "generic_name": "Human Insulin",
+  "dosage_form": "Injection",
+  "strength": "100 IU/ml",
+  "unit": "Vial",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000032"
+  },
+  "medicine_id": 50,
+  "category_id": 5,
+  "medicine_code": "DB0010",
+  "batch_prefix": "DB",
+  "medicine_name": "Human Insulin NPH 100 IU/ml",
+  "generic_name": "Isophane Human Insulin",
+  "dosage_form": "Injection",
+  "strength": "100 IU/ml",
+  "unit": "Vial",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000033"
+  },
+  "medicine_id": 51,
+  "category_id": 6,
+  "medicine_code": "RS0001",
+  "batch_prefix": "RS",
+  "medicine_name": "Salbutamol Inhaler 100 mcg",
+  "generic_name": "Salbutamol",
+  "dosage_form": "Metered-dose Inhaler",
+  "strength": "100 mcg/dose",
+  "unit": "Inhaler",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000034"
+  },
+  "medicine_id": 52,
+  "category_id": 6,
+  "medicine_code": "RS0002",
+  "batch_prefix": "RS",
+  "medicine_name": "Salbutamol Syrup 2 mg/5 ml",
+  "generic_name": "Salbutamol",
+  "dosage_form": "Syrup",
+  "strength": "2 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000035"
+  },
+  "medicine_id": 53,
+  "category_id": 6,
+  "medicine_code": "RS0003",
+  "batch_prefix": "RS",
+  "medicine_name": "Budesonide Inhaler 200 mcg",
+  "generic_name": "Budesonide",
+  "dosage_form": "Dry-powder Inhaler",
+  "strength": "200 mcg/dose",
+  "unit": "Inhaler",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000036"
+  },
+  "medicine_id": 54,
+  "category_id": 6,
+  "medicine_code": "RS0004",
+  "batch_prefix": "RS",
+  "medicine_name": "Beclometasone Inhaler 50 mcg",
+  "generic_name": "Beclometasone",
+  "dosage_form": "Metered-dose Inhaler",
+  "strength": "50 mcg/dose",
+  "unit": "Inhaler",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000037"
+  },
+  "medicine_id": 55,
+  "category_id": 6,
+  "medicine_code": "RS0005",
+  "batch_prefix": "RS",
+  "medicine_name": "Montelukast 10 mg",
+  "generic_name": "Montelukast",
+  "dosage_form": "Tablet",
+  "strength": "10 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000038"
+  },
+  "medicine_id": 56,
+  "category_id": 6,
+  "medicine_code": "RS0006",
+  "batch_prefix": "RS",
+  "medicine_name": "Ambroxol 30 mg",
+  "generic_name": "Ambroxol",
+  "dosage_form": "Tablet",
+  "strength": "30 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000039"
+  },
+  "medicine_id": 57,
+  "category_id": 6,
+  "medicine_code": "RS0007",
+  "batch_prefix": "RS",
+  "medicine_name": "Ambroxol Syrup 15 mg/5 ml",
+  "generic_name": "Ambroxol",
+  "dosage_form": "Syrup",
+  "strength": "15 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000003a"
+  },
+  "medicine_id": 58,
+  "category_id": 6,
+  "medicine_code": "RS0008",
+  "batch_prefix": "RS",
+  "medicine_name": "Dextromethorphan Syrup 15 mg/5 ml",
+  "generic_name": "Dextromethorphan",
+  "dosage_form": "Syrup",
+  "strength": "15 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000003b"
+  },
+  "medicine_id": 59,
+  "category_id": 6,
+  "medicine_code": "RS0009",
+  "batch_prefix": "RS",
+  "medicine_name": "Acetylcysteine 200 mg",
+  "generic_name": "Acetylcysteine",
+  "dosage_form": "Powder for Solution",
+  "strength": "200 mg",
+  "unit": "Sachet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000003c"
+  },
+  "medicine_id": 60,
+  "category_id": 6,
+  "medicine_code": "RS0010",
+  "batch_prefix": "RS",
+  "medicine_name": "Theophylline SR 200 mg",
+  "generic_name": "Theophylline",
+  "dosage_form": "Sustained-release Tablet",
+  "strength": "200 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000003d"
+  },
+  "medicine_id": 61,
+  "category_id": 7,
+  "medicine_code": "AL0001",
+  "batch_prefix": "AL",
+  "medicine_name": "Cetirizine 10 mg",
+  "generic_name": "Cetirizine",
+  "dosage_form": "Tablet",
+  "strength": "10 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000003e"
+  },
+  "medicine_id": 62,
+  "category_id": 7,
+  "medicine_code": "AL0002",
+  "batch_prefix": "AL",
+  "medicine_name": "Loratadine 10 mg",
+  "generic_name": "Loratadine",
+  "dosage_form": "Tablet",
+  "strength": "10 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000003f"
+  },
+  "medicine_id": 63,
+  "category_id": 7,
+  "medicine_code": "AL0003",
+  "batch_prefix": "AL",
+  "medicine_name": "Fexofenadine 120 mg",
+  "generic_name": "Fexofenadine",
+  "dosage_form": "Tablet",
+  "strength": "120 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000040"
+  },
+  "medicine_id": 64,
+  "category_id": 7,
+  "medicine_code": "AL0004",
+  "batch_prefix": "AL",
+  "medicine_name": "Chlorpheniramine 4 mg",
+  "generic_name": "Chlorpheniramine",
+  "dosage_form": "Tablet",
+  "strength": "4 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000041"
+  },
+  "medicine_id": 65,
+  "category_id": 7,
+  "medicine_code": "AL0005",
+  "batch_prefix": "AL",
+  "medicine_name": "Levocetirizine 5 mg",
+  "generic_name": "Levocetirizine",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000042"
+  },
+  "medicine_id": 66,
+  "category_id": 7,
+  "medicine_code": "AL0006",
+  "batch_prefix": "AL",
+  "medicine_name": "Cetirizine Syrup 5 mg/5 ml",
+  "generic_name": "Cetirizine",
+  "dosage_form": "Syrup",
+  "strength": "5 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000043"
+  },
+  "medicine_id": 67,
+  "category_id": 7,
+  "medicine_code": "AL0007",
+  "batch_prefix": "AL",
+  "medicine_name": "Diphenhydramine 25 mg",
+  "generic_name": "Diphenhydramine",
+  "dosage_form": "Capsule",
+  "strength": "25 mg",
+  "unit": "Capsule",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000044"
+  },
+  "medicine_id": 68,
+  "category_id": 7,
+  "medicine_code": "AL0008",
+  "batch_prefix": "AL",
+  "medicine_name": "Promethazine 25 mg",
+  "generic_name": "Promethazine",
+  "dosage_form": "Tablet",
+  "strength": "25 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000045"
+  },
+  "medicine_id": 69,
+  "category_id": 7,
+  "medicine_code": "AL0009",
+  "batch_prefix": "AL",
+  "medicine_name": "Hydrocortisone Cream 1%",
+  "generic_name": "Hydrocortisone",
+  "dosage_form": "Cream",
+  "strength": "1%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000046"
+  },
+  "medicine_id": 70,
+  "category_id": 7,
+  "medicine_code": "AL0010",
+  "batch_prefix": "AL",
+  "medicine_name": "Calamine Lotion",
+  "generic_name": "Calamine + Zinc Oxide",
+  "dosage_form": "Lotion",
+  "strength": "15% + 5%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000047"
+  },
+  "medicine_id": 71,
+  "category_id": 8,
+  "medicine_code": "VT0001",
+  "batch_prefix": "VT",
+  "medicine_name": "Vitamin C 500 mg",
+  "generic_name": "Ascorbic Acid",
+  "dosage_form": "Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000048"
+  },
+  "medicine_id": 72,
+  "category_id": 8,
+  "medicine_code": "VT0002",
+  "batch_prefix": "VT",
+  "medicine_name": "Vitamin B Complex",
+  "generic_name": "Vitamin B Complex",
+  "dosage_form": "Tablet",
+  "strength": "Standard",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000049"
+  },
+  "medicine_id": 73,
+  "category_id": 8,
+  "medicine_code": "VT0003",
+  "batch_prefix": "VT",
+  "medicine_name": "Vitamin B1 100 mg",
+  "generic_name": "Thiamine",
+  "dosage_form": "Tablet",
+  "strength": "100 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000004a"
+  },
+  "medicine_id": 74,
+  "category_id": 8,
+  "medicine_code": "VT0004",
+  "batch_prefix": "VT",
+  "medicine_name": "Vitamin B6 50 mg",
+  "generic_name": "Pyridoxine",
+  "dosage_form": "Tablet",
+  "strength": "50 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000004b"
+  },
+  "medicine_id": 75,
+  "category_id": 8,
+  "medicine_code": "VT0005",
+  "batch_prefix": "VT",
+  "medicine_name": "Vitamin B12 500 mcg",
+  "generic_name": "Cyanocobalamin",
+  "dosage_form": "Tablet",
+  "strength": "500 mcg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000004c"
+  },
+  "medicine_id": 76,
+  "category_id": 8,
+  "medicine_code": "VT0006",
+  "batch_prefix": "VT",
+  "medicine_name": "Vitamin D3 1000 IU",
+  "generic_name": "Cholecalciferol",
+  "dosage_form": "Tablet",
+  "strength": "1000 IU",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000004d"
+  },
+  "medicine_id": 77,
+  "category_id": 8,
+  "medicine_code": "VT0007",
+  "batch_prefix": "VT",
+  "medicine_name": "Calcium + Vitamin D3",
+  "generic_name": "Calcium Carbonate + Cholecalciferol",
+  "dosage_form": "Tablet",
+  "strength": "500 mg + 400 IU",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000004e"
+  },
+  "medicine_id": 78,
+  "category_id": 8,
+  "medicine_code": "VT0008",
+  "batch_prefix": "VT",
+  "medicine_name": "Ferrous Sulfate + Folic Acid",
+  "generic_name": "Ferrous Sulfate + Folic Acid",
+  "dosage_form": "Tablet",
+  "strength": "200 mg + 400 mcg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000004f"
+  },
+  "medicine_id": 79,
+  "category_id": 8,
+  "medicine_code": "VT0009",
+  "batch_prefix": "VT",
+  "medicine_name": "Zinc 20 mg",
+  "generic_name": "Zinc Sulfate",
+  "dosage_form": "Tablet",
+  "strength": "20 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000050"
+  },
+  "medicine_id": 80,
+  "category_id": 8,
+  "medicine_code": "VT0010",
+  "batch_prefix": "VT",
+  "medicine_name": "Multivitamin Syrup",
+  "generic_name": "Multivitamins",
+  "dosage_form": "Syrup",
+  "strength": "Standard",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000051"
+  },
+  "medicine_id": 81,
+  "category_id": 9,
+  "medicine_code": "SC0001",
+  "batch_prefix": "SC",
+  "medicine_name": "Clotrimazole Cream 1%",
+  "generic_name": "Clotrimazole",
+  "dosage_form": "Cream",
+  "strength": "1%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000052"
+  },
+  "medicine_id": 82,
+  "category_id": 9,
+  "medicine_code": "SC0002",
+  "batch_prefix": "SC",
+  "medicine_name": "Miconazole Cream 2%",
+  "generic_name": "Miconazole",
+  "dosage_form": "Cream",
+  "strength": "2%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000053"
+  },
+  "medicine_id": 83,
+  "category_id": 9,
+  "medicine_code": "SC0003",
+  "batch_prefix": "SC",
+  "medicine_name": "Betamethasone Cream 0.1%",
+  "generic_name": "Betamethasone",
+  "dosage_form": "Cream",
+  "strength": "0.1%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000054"
+  },
+  "medicine_id": 84,
+  "category_id": 9,
+  "medicine_code": "SC0004",
+  "batch_prefix": "SC",
+  "medicine_name": "Fusidic Acid Cream 2%",
+  "generic_name": "Fusidic Acid",
+  "dosage_form": "Cream",
+  "strength": "2%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000055"
+  },
+  "medicine_id": 85,
+  "category_id": 9,
+  "medicine_code": "SC0005",
+  "batch_prefix": "SC",
+  "medicine_name": "Mupirocin Ointment 2%",
+  "generic_name": "Mupirocin",
+  "dosage_form": "Ointment",
+  "strength": "2%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000056"
+  },
+  "medicine_id": 86,
+  "category_id": 9,
+  "medicine_code": "SC0006",
+  "batch_prefix": "SC",
+  "medicine_name": "Permethrin Cream 5%",
+  "generic_name": "Permethrin",
+  "dosage_form": "Cream",
+  "strength": "5%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000057"
+  },
+  "medicine_id": 87,
+  "category_id": 9,
+  "medicine_code": "SC0007",
+  "batch_prefix": "SC",
+  "medicine_name": "Benzoyl Peroxide Gel 5%",
+  "generic_name": "Benzoyl Peroxide",
+  "dosage_form": "Gel",
+  "strength": "5%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000058"
+  },
+  "medicine_id": 88,
+  "category_id": 9,
+  "medicine_code": "SC0008",
+  "batch_prefix": "SC",
+  "medicine_name": "Povidone-Iodine Solution 10%",
+  "generic_name": "Povidone-Iodine",
+  "dosage_form": "Topical Solution",
+  "strength": "10%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000059"
+  },
+  "medicine_id": 89,
+  "category_id": 9,
+  "medicine_code": "SC0009",
+  "batch_prefix": "SC",
+  "medicine_name": "Silver Sulfadiazine Cream 1%",
+  "generic_name": "Silver Sulfadiazine",
+  "dosage_form": "Cream",
+  "strength": "1%",
+  "unit": "Tube",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000005a"
+  },
+  "medicine_id": 90,
+  "category_id": 9,
+  "medicine_code": "SC0010",
+  "batch_prefix": "SC",
+  "medicine_name": "Ketoconazole Shampoo 2%",
+  "generic_name": "Ketoconazole",
+  "dosage_form": "Shampoo",
+  "strength": "2%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000005b"
+  },
+  "medicine_id": 91,
+  "category_id": 10,
+  "medicine_code": "EE0001",
+  "batch_prefix": "EE",
+  "medicine_name": "Chloramphenicol Eye Drops 0.5%",
+  "generic_name": "Chloramphenicol",
+  "dosage_form": "Eye Drops",
+  "strength": "0.5%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000005c"
+  },
+  "medicine_id": 92,
+  "category_id": 10,
+  "medicine_code": "EE0002",
+  "batch_prefix": "EE",
+  "medicine_name": "Ciprofloxacin Eye Drops 0.3%",
+  "generic_name": "Ciprofloxacin",
+  "dosage_form": "Eye Drops",
+  "strength": "0.3%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000005d"
+  },
+  "medicine_id": 93,
+  "category_id": 10,
+  "medicine_code": "EE0003",
+  "batch_prefix": "EE",
+  "medicine_name": "Artificial Tears",
+  "generic_name": "Carboxymethylcellulose",
+  "dosage_form": "Eye Drops",
+  "strength": "0.5%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000005e"
+  },
+  "medicine_id": 94,
+  "category_id": 10,
+  "medicine_code": "EE0004",
+  "batch_prefix": "EE",
+  "medicine_name": "Timolol Eye Drops 0.5%",
+  "generic_name": "Timolol",
+  "dosage_form": "Eye Drops",
+  "strength": "0.5%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000005f"
+  },
+  "medicine_id": 95,
+  "category_id": 10,
+  "medicine_code": "EE0005",
+  "batch_prefix": "EE",
+  "medicine_name": "Olopatadine Eye Drops 0.1%",
+  "generic_name": "Olopatadine",
+  "dosage_form": "Eye Drops",
+  "strength": "0.1%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000060"
+  },
+  "medicine_id": 96,
+  "category_id": 10,
+  "medicine_code": "EE0006",
+  "batch_prefix": "EE",
+  "medicine_name": "Dexamethasone Eye Drops 0.1%",
+  "generic_name": "Dexamethasone",
+  "dosage_form": "Eye Drops",
+  "strength": "0.1%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000061"
+  },
+  "medicine_id": 97,
+  "category_id": 10,
+  "medicine_code": "EE0007",
+  "batch_prefix": "EE",
+  "medicine_name": "Ofloxacin Ear Drops 0.3%",
+  "generic_name": "Ofloxacin",
+  "dosage_form": "Ear Drops",
+  "strength": "0.3%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000062"
+  },
+  "medicine_id": 98,
+  "category_id": 10,
+  "medicine_code": "EE0008",
+  "batch_prefix": "EE",
+  "medicine_name": "Chloramphenicol Ear Drops 5%",
+  "generic_name": "Chloramphenicol",
+  "dosage_form": "Ear Drops",
+  "strength": "5%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000063"
+  },
+  "medicine_id": 99,
+  "category_id": 10,
+  "medicine_code": "EE0009",
+  "batch_prefix": "EE",
+  "medicine_name": "Sodium Chloride Eye Drops 0.9%",
+  "generic_name": "Sodium Chloride",
+  "dosage_form": "Eye Drops",
+  "strength": "0.9%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000064"
+  },
+  "medicine_id": 100,
+  "category_id": 10,
+  "medicine_code": "EE0010",
+  "batch_prefix": "EE",
+  "medicine_name": "Acetic Acid Ear Drops 2%",
+  "generic_name": "Acetic Acid",
+  "dosage_form": "Ear Drops",
+  "strength": "2%",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000065"
+  },
+  "medicine_id": 101,
+  "category_id": 11,
+  "medicine_code": "HE0001",
+  "batch_prefix": "HE",
+  "medicine_name": "Prednisolone 5 mg",
+  "generic_name": "Prednisolone",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000066"
+  },
+  "medicine_id": 102,
+  "category_id": 11,
+  "medicine_code": "HE0002",
+  "batch_prefix": "HE",
+  "medicine_name": "Dexamethasone 0.5 mg",
+  "generic_name": "Dexamethasone",
+  "dosage_form": "Tablet",
+  "strength": "0.5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000067"
+  },
+  "medicine_id": 103,
+  "category_id": 11,
+  "medicine_code": "HE0003",
+  "batch_prefix": "HE",
+  "medicine_name": "Hydrocortisone Injection 100 mg",
+  "generic_name": "Hydrocortisone",
+  "dosage_form": "Injection",
+  "strength": "100 mg",
+  "unit": "Vial",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000068"
+  },
+  "medicine_id": 104,
+  "category_id": 11,
+  "medicine_code": "HE0004",
+  "batch_prefix": "HE",
+  "medicine_name": "Levothyroxine 50 mcg",
+  "generic_name": "Levothyroxine",
+  "dosage_form": "Tablet",
+  "strength": "50 mcg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000069"
+  },
+  "medicine_id": 105,
+  "category_id": 11,
+  "medicine_code": "HE0005",
+  "batch_prefix": "HE",
+  "medicine_name": "Levothyroxine 100 mcg",
+  "generic_name": "Levothyroxine",
+  "dosage_form": "Tablet",
+  "strength": "100 mcg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000006a"
+  },
+  "medicine_id": 106,
+  "category_id": 11,
+  "medicine_code": "HE0006",
+  "batch_prefix": "HE",
+  "medicine_name": "Carbimazole 5 mg",
+  "generic_name": "Carbimazole",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000006b"
+  },
+  "medicine_id": 107,
+  "category_id": 11,
+  "medicine_code": "HE0007",
+  "batch_prefix": "HE",
+  "medicine_name": "Propylthiouracil 50 mg",
+  "generic_name": "Propylthiouracil",
+  "dosage_form": "Tablet",
+  "strength": "50 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000006c"
+  },
+  "medicine_id": 108,
+  "category_id": 11,
+  "medicine_code": "HE0008",
+  "batch_prefix": "HE",
+  "medicine_name": "Fludrocortisone 0.1 mg",
+  "generic_name": "Fludrocortisone",
+  "dosage_form": "Tablet",
+  "strength": "0.1 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000006d"
+  },
+  "medicine_id": 109,
+  "category_id": 11,
+  "medicine_code": "HE0009",
+  "batch_prefix": "HE",
+  "medicine_name": "Methylprednisolone 4 mg",
+  "generic_name": "Methylprednisolone",
+  "dosage_form": "Tablet",
+  "strength": "4 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000006e"
+  },
+  "medicine_id": 110,
+  "category_id": 11,
+  "medicine_code": "HE0010",
+  "batch_prefix": "HE",
+  "medicine_name": "Desmopressin 0.1 mg",
+  "generic_name": "Desmopressin",
+  "dosage_form": "Tablet",
+  "strength": "0.1 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce001000000000000006f"
+  },
+  "medicine_id": 111,
+  "category_id": 12,
+  "medicine_code": "WC0001",
+  "batch_prefix": "WC",
+  "medicine_name": "Folic Acid 5 mg",
+  "generic_name": "Folic Acid",
+  "dosage_form": "Tablet",
+  "strength": "5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000070"
+  },
+  "medicine_id": 112,
+  "category_id": 12,
+  "medicine_code": "WC0002",
+  "batch_prefix": "WC",
+  "medicine_name": "Combined Oral Contraceptive",
+  "generic_name": "Ethinylestradiol + Levonorgestrel",
+  "dosage_form": "Tablet",
+  "strength": "30 mcg + 150 mcg",
+  "unit": "Pack",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000071"
+  },
+  "medicine_id": 113,
+  "category_id": 12,
+  "medicine_code": "WC0003",
+  "batch_prefix": "WC",
+  "medicine_name": "Levonorgestrel 1.5 mg",
+  "generic_name": "Levonorgestrel",
+  "dosage_form": "Tablet",
+  "strength": "1.5 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000072"
+  },
+  "medicine_id": 114,
+  "category_id": 12,
+  "medicine_code": "WC0004",
+  "batch_prefix": "WC",
+  "medicine_name": "Clotrimazole Vaginal Tablet 500 mg",
+  "generic_name": "Clotrimazole",
+  "dosage_form": "Vaginal Tablet",
+  "strength": "500 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000073"
+  },
+  "medicine_id": 115,
+  "category_id": 12,
+  "medicine_code": "WC0005",
+  "batch_prefix": "WC",
+  "medicine_name": "Iron + Folic Acid Syrup",
+  "generic_name": "Ferrous Salt + Folic Acid",
+  "dosage_form": "Syrup",
+  "strength": "Standard",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000074"
+  },
+  "medicine_id": 116,
+  "category_id": 12,
+  "medicine_code": "WC0006",
+  "batch_prefix": "WC",
+  "medicine_name": "Paracetamol Drops 100 mg/ml",
+  "generic_name": "Paracetamol",
+  "dosage_form": "Oral Drops",
+  "strength": "100 mg/ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000075"
+  },
+  "medicine_id": 117,
+  "category_id": 12,
+  "medicine_code": "WC0007",
+  "batch_prefix": "WC",
+  "medicine_name": "Zinc Syrup 10 mg/5 ml",
+  "generic_name": "Zinc Sulfate",
+  "dosage_form": "Syrup",
+  "strength": "10 mg/5 ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000076"
+  },
+  "medicine_id": 118,
+  "category_id": 12,
+  "medicine_code": "WC0008",
+  "batch_prefix": "WC",
+  "medicine_name": "Albendazole 400 mg",
+  "generic_name": "Albendazole",
+  "dosage_form": "Chewable Tablet",
+  "strength": "400 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000077"
+  },
+  "medicine_id": 119,
+  "category_id": 12,
+  "medicine_code": "WC0009",
+  "batch_prefix": "WC",
+  "medicine_name": "Mebendazole 100 mg",
+  "generic_name": "Mebendazole",
+  "dosage_form": "Chewable Tablet",
+  "strength": "100 mg",
+  "unit": "Tablet",
+  "warehouse_min_stock": 100,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "a11ce0010000000000000078"
+  },
+  "medicine_id": 120,
+  "category_id": 12,
+  "medicine_code": "WC0010",
+  "batch_prefix": "WC",
+  "medicine_name": "Nystatin Oral Suspension 100,000 IU/ml",
+  "generic_name": "Nystatin",
+  "dosage_form": "Oral Suspension",
+  "strength": "100,000 IU/ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 20,
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a6784607b31ab27577a9742"
+  },
+  "medicine_id": 1003,
+  "category_id": 10,
+  "medicine_code": "EE0011",
+  "medicine_name": "Fresh Tone",
+  "generic_name": "Timolo",
+  "batch_prefix": "EE",
+  "dosage_form": "Drops",
+  "strength": "0.5",
+  "unit": "Bottle",
+  "warehouse_min_stock": 100,
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-27T16:16:32.362Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-27T16:16:32.362Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a709c686a053ddbb590281e"
+  },
+  "medicine_id": 1004,
+  "category_id": 9,
+  "medicine_code": "SC0011",
+  "medicine_name": "Bioderma",
+  "generic_name": "Centella",
+  "batch_prefix": "SC",
+  "dosage_form": "Drops",
+  "strength": "50ml",
+  "unit": "Bottle",
+  "warehouse_min_stock": 50,
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-08-03T13:49:28.590Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-03T13:49:28.590Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733a1d6a5fb13d50ab4ac7"
+  },
+  "medicine_id": 1006,
+  "category_id": 11,
+  "medicine_code": "HE0011",
+  "medicine_name": "Dolfenal",
+  "generic_name": "tomnic acid",
+  "batch_prefix": "AN",
+  "dosage_form": "Tablet",
+  "strength": "500mg",
+  "unit": "Strip",
+  "warehouse_min_stock": 50,
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-08-05T13:26:53.818Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:26:53.818Z"
+  }
+}]

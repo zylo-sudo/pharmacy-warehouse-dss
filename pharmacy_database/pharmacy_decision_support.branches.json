@@ -1,0 +1,90 @@
+[{
+  "_id": {
+    "$oid": "6a6359e9b8c948289a509643"
+  },
+  "branch_id": 1,
+  "branch_code": "BR001",
+  "branch_name": "Yangon",
+  "address": "Yangon",
+  "phone": "09654654213",
+  "email": "yangonpharmacy@gmail.com",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:26:17.054Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:26:17.054Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635a1bb8c948289a50964a"
+  },
+  "branch_id": 2,
+  "branch_code": "BR002",
+  "branch_name": "Mandalay",
+  "address": "Mandalay",
+  "phone": "09765456339",
+  "email": "mandalaypharmacy@gmail.com",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:27:07.936Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:27:07.936Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635a4cb8c948289a509651"
+  },
+  "branch_id": 3,
+  "branch_code": "BR003",
+  "branch_name": "Nay Pyi Taw",
+  "address": "Nay Pyi Taw",
+  "phone": "09429876440",
+  "email": "naypyitawpharmacy@gmail.com",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:27:56.604Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:27:56.604Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635b7e4ccdd86d191a0b94"
+  },
+  "branch_id": 4,
+  "branch_code": "BR004",
+  "branch_name": "Mawlamyine",
+  "address": "Mawlamyine",
+  "phone": "0998542382",
+  "email": "mawlamyinepharmacy@gmail.com",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:33:02.494Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:37:30.278Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635bdc4ccdd86d191a0b9b"
+  },
+  "branch_id": 5,
+  "branch_code": "BR005",
+  "branch_name": "Taunggyi",
+  "address": "Taunggyi",
+  "phone": "09426765891",
+  "email": "Taunggyipharmacy@gmail.com",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:34:36.173Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:37:55.567Z"
+  }
+}]

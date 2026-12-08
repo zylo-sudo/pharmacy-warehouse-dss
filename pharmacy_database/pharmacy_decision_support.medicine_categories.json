@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059bb"
+  },
+  "category_id": 1,
+  "category_name": "Pain Relief",
+  "category_prefix": "PR",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059bc"
+  },
+  "category_id": 2,
+  "category_name": "Antibiotics",
+  "category_prefix": "AN",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059bd"
+  },
+  "category_id": 3,
+  "category_name": "Digestive Health",
+  "category_prefix": "DH",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059be"
+  },
+  "category_id": 4,
+  "category_name": "Heart & Blood Pressure",
+  "category_prefix": "HB",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059bf"
+  },
+  "category_id": 5,
+  "category_name": "Diabetes",
+  "category_prefix": "DB",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c0"
+  },
+  "category_id": 6,
+  "category_name": "Respiratory",
+  "category_prefix": "RS",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c1"
+  },
+  "category_id": 7,
+  "category_name": "Allergy",
+  "category_prefix": "AL",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c2"
+  },
+  "category_id": 8,
+  "category_name": "Vitamins & Supplements",
+  "category_prefix": "VT",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c3"
+  },
+  "category_id": 9,
+  "category_name": "Skin Care",
+  "category_prefix": "SC",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c4"
+  },
+  "category_id": 10,
+  "category_name": "Eye & Ear Care",
+  "category_prefix": "EE",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c5"
+  },
+  "category_id": 11,
+  "category_name": "Hormones & Endocrine",
+  "category_prefix": "HE",
+  "status": "Active"
+},
+{
+  "_id": {
+    "$oid": "6a5f917f80fcc2abcea059c6"
+  },
+  "category_id": 12,
+  "category_name": "Women's & Children's Health",
+  "category_prefix": "WC",
+  "status": "Active"
+}]

@@ -1,0 +1,198 @@
+[{
+  "_id": {
+    "$oid": "6a5f6ce00b59b9db6f91c366"
+  },
+  "user_id": 1,
+  "branch_id": null,
+  "full_name": "System Manager",
+  "username": "manager",
+  "password_hash": "$2b$12$qXP4Taa7TZfBRC3LLTYRDuCGOE7c6WD98O.P4Y0ypGC0dZjhqrgGu",
+  "role": "Manager",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-21T12:58:08.165Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-21T12:58:08.165Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635d1c4ccdd86d191a0bdd"
+  },
+  "user_id": 2,
+  "branch_id": 1,
+  "full_name": "Aung Kyaw",
+  "username": "cashier1",
+  "password_hash": "$2b$12$uqKDCl2.JxyfBbk5ZWmkWOzgMuJHC.E94cU0.VsXrOUbLGrRSYUOS",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:39:56.486Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:39:56.486Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635d824ccdd86d191a0bf1"
+  },
+  "user_id": 3,
+  "branch_id": 1,
+  "full_name": "Su Su Mon",
+  "username": "cashier2",
+  "password_hash": "$2b$12$QHNd0DhNoNLK8c6OBPB.QefSn8QrZCN0jwI3U9kJYT/vks.nO9lf6",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:41:38.777Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:41:38.777Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635ddb4ccdd86d191a0bfd"
+  },
+  "user_id": 4,
+  "branch_id": 2,
+  "full_name": "Kyaw Min",
+  "username": "cashier3",
+  "password_hash": "$2b$12$YFlvJsNSsuYmi2kWJu3P7OYthVzVf.GmaO368q7Lqd3dmvmi0lWYi",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:43:07.807Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:43:07.807Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635dff4ccdd86d191a0c05"
+  },
+  "user_id": 5,
+  "branch_id": 2,
+  "full_name": "Zaw Lin",
+  "username": "cashier4",
+  "password_hash": "$2b$12$vUzC6mUccU/mPPVk4iowgO9h.O28sW9MFrSo6wo0NLHDHhHzy9BGK",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:43:43.816Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:43:43.816Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635e5c4ccdd86d191a0c0d"
+  },
+  "user_id": 6,
+  "branch_id": 3,
+  "full_name": "Hnin Ei",
+  "username": "cashier5",
+  "password_hash": "$2b$12$lZH7u80Aurk4990xzvvmT.EJlBzd/TbDc.XF3XfhubBdAyWkgqKku",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:45:16.615Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:45:16.615Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a635e844ccdd86d191a0c15"
+  },
+  "user_id": 7,
+  "branch_id": 3,
+  "full_name": "Min Thu",
+  "username": "cashier6",
+  "password_hash": "$2b$12$CgUSWA/5S4n1tBRVNaYApOzpFCv7lID1JHR2mVpX/os14PgVY3ud2",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T12:45:56.949Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T12:45:56.949Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a63695fa0ddfd8055102c73"
+  },
+  "user_id": 8,
+  "branch_id": 4,
+  "full_name": "Htoo Htoo",
+  "username": "cashier7",
+  "password_hash": "$2b$12$HiVapb22gijbdppgHWJ6guFM5rQm21c0RqdLXnLIEEzKPjJuQZntK",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T13:32:15.318Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T13:32:15.318Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a636998a0ddfd8055102c7b"
+  },
+  "user_id": 9,
+  "branch_id": 4,
+  "full_name": "Chan Myae",
+  "username": "cashier8",
+  "password_hash": "$2b$12$9glpWNTkKfSVqjjQoLR4IuU4vrJCkWNXbM72rvoC9rVyqht3EDYFS",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T13:33:12.436Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T13:33:12.436Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a6369cfa0ddfd8055102c83"
+  },
+  "user_id": 10,
+  "branch_id": 5,
+  "full_name": "Sai Khant",
+  "username": "cashier9",
+  "password_hash": "$2b$12$eZ23UJAi38UE02MIZWbYJeg46xbpEVXpakyRjgFTtkUERCQP4bsIu",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T13:34:07.294Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-24T13:34:07.294Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a6369fba0ddfd8055102c8b"
+  },
+  "user_id": 11,
+  "branch_id": 5,
+  "full_name": "Nang Su",
+  "username": "cashier10",
+  "password_hash": "$2b$12$x/gQUdfDatmrcvnrrVyEwuMFb7SQrMQBU6VeEenkwhD5TFo5Ewr9y",
+  "role": "Cashier",
+  "status": "Active",
+  "created_at": {
+    "$date": "2026-07-24T13:34:50.995Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-03T14:53:27.257Z"
+  }
+}]

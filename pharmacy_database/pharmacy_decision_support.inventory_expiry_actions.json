@@ -1,0 +1,66 @@
+[{
+  "_id": {
+    "$oid": "6a71d5f9e4e2b666a4d030cc"
+  },
+  "source": "branch",
+  "location": "Nay Pyi Taw",
+  "branch_id": 3,
+  "medicine_id": 38,
+  "medicine_code": "HB0008",
+  "medicine_name": "Furosemide 40 mg",
+  "batch_number": "HBB30038",
+  "expiry_date": {
+    "$date": "2025-10-03T12:00:00.000Z"
+  },
+  "action": "Quarantine",
+  "quantity": 58,
+  "reason": "expired",
+  "performed_by": "manager",
+  "performed_at": {
+    "$date": "2026-08-04T12:07:21.739Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a71d6fde4e2b666a4d030cd"
+  },
+  "source": "branch",
+  "location": "Mandalay",
+  "branch_id": 2,
+  "medicine_id": 38,
+  "medicine_code": "HB0008",
+  "medicine_name": "Furosemide 40 mg",
+  "batch_number": "HBB20038",
+  "expiry_date": {
+    "$date": "2024-12-30T12:00:00.000Z"
+  },
+  "action": "Quarantine",
+  "quantity": 142,
+  "reason": "expiray",
+  "performed_by": "manager",
+  "performed_at": {
+    "$date": "2026-08-04T12:11:41.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a71d74ee4e2b666a4d030ce"
+  },
+  "source": "branch",
+  "location": "Taunggyi",
+  "branch_id": 5,
+  "medicine_id": 57,
+  "medicine_code": "RS0007",
+  "medicine_name": "Ambroxol Syrup 15 mg/5 ml",
+  "batch_number": "RSB50057",
+  "expiry_date": {
+    "$date": "2025-01-02T12:00:00.000Z"
+  },
+  "action": "Quarantine",
+  "quantity": 2,
+  "reason": "expray",
+  "performed_by": "manager",
+  "performed_at": {
+    "$date": "2026-08-04T12:13:02.904Z"
+  }
+}]

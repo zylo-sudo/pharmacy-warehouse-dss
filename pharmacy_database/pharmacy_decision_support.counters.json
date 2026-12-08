@@ -1,0 +1,88 @@
+[{
+  "_id": "branch_id",
+  "sequence_value": 5
+},
+{
+  "_id": "user_id",
+  "sequence_value": 11
+},
+{
+  "_id": "category_id",
+  "sequence_value": 6
+},
+{
+  "_id": "warehouse_receipt_number",
+  "sequence_value": 11
+},
+{
+  "_id": "medicine_id",
+  "sequence_value": 1006
+},
+{
+  "_id": "supplier_id",
+  "sequence_value": 4
+},
+{
+  "_id": "warehouse_receipt_id",
+  "sequence_value": 11
+},
+{
+  "_id": "warehouse_receipt_item_id",
+  "sequence_value": 11
+},
+{
+  "_id": "warehouse_stock_id",
+  "sequence_value": 135
+},
+{
+  "_id": "stock_transfer_id",
+  "sequence_value": 23
+},
+{
+  "_id": "stock_transfer_item_id",
+  "sequence_value": 28
+},
+{
+  "_id": "branch_stock_id",
+  "sequence_value": 4534
+},
+{
+  "_id": "sale_id",
+  "sequence_value": 0
+},
+{
+  "_id": "invoice_number",
+  "sequence_value": 2
+},
+{
+  "_id": "sale_item_id",
+  "sequence_value": 0
+},
+{
+  "_id": "sale_record_id",
+  "sequence_value": 112132
+},
+{
+  "_id": "invoice_number_BR01",
+  "sequence_value": 1216
+},
+{
+  "_id": "invoice_number_BR03",
+  "sequence_value": 448
+},
+{
+  "_id": "invoice_number_BR02",
+  "sequence_value": 748
+},
+{
+  "_id": "restock_request_id",
+  "sequence_value": 1
+},
+{
+  "_id": "invoice_number_BR06",
+  "sequence_value": 1
+},
+{
+  "_id": "invoice_number_BR05",
+  "sequence_value": 392
+}]

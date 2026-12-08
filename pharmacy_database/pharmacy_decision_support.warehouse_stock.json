@@ -1,0 +1,2445 @@
+[{
+  "_id": {
+    "$oid": "baaee0010000000000000001"
+  },
+  "warehouse_stock_id": 1,
+  "medicine_id": 1,
+  "batch_number": "PR260001",
+  "expiry_date": {
+    "$date": "2027-04-30T12:00:00.000Z"
+  },
+  "opening_quantity": 904,
+  "quantity_transferred": 86,
+  "quantity_available": 818,
+  "purchase_price": 80,
+  "updated_at": {
+    "$date": "2026-07-18T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000002"
+  },
+  "warehouse_stock_id": 2,
+  "medicine_id": 2,
+  "batch_number": "PR260002",
+  "expiry_date": {
+    "$date": "2027-07-27T12:00:00.000Z"
+  },
+  "opening_quantity": 309,
+  "quantity_transferred": 218,
+  "quantity_available": 91,
+  "purchase_price": 1500,
+  "updated_at": {
+    "$date": "2026-05-27T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000003"
+  },
+  "warehouse_stock_id": 3,
+  "medicine_id": 3,
+  "batch_number": "PR260003",
+  "expiry_date": {
+    "$date": "2028-05-12T12:00:00.000Z"
+  },
+  "opening_quantity": 387,
+  "quantity_transferred": 137,
+  "quantity_available": 250,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-06-03T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000004"
+  },
+  "warehouse_stock_id": 4,
+  "medicine_id": 4,
+  "batch_number": "PR260004",
+  "expiry_date": {
+    "$date": "2027-03-07T12:00:00.000Z"
+  },
+  "opening_quantity": 305,
+  "quantity_transferred": 196,
+  "quantity_available": 109,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-06-21T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000005"
+  },
+  "warehouse_stock_id": 5,
+  "medicine_id": 5,
+  "batch_number": "PR260005",
+  "expiry_date": {
+    "$date": "2028-06-05T12:00:00.000Z"
+  },
+  "opening_quantity": 821,
+  "quantity_transferred": 51,
+  "quantity_available": 770,
+  "purchase_price": 150,
+  "updated_at": {
+    "$date": "2026-06-21T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000006"
+  },
+  "warehouse_stock_id": 6,
+  "medicine_id": 6,
+  "batch_number": "PR260006",
+  "expiry_date": {
+    "$date": "2028-05-19T12:00:00.000Z"
+  },
+  "opening_quantity": 241,
+  "quantity_transferred": 219,
+  "quantity_available": 22,
+  "purchase_price": 2500,
+  "updated_at": {
+    "$date": "2026-06-25T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000007"
+  },
+  "warehouse_stock_id": 7,
+  "medicine_id": 7,
+  "batch_number": "PR260007",
+  "expiry_date": {
+    "$date": "2028-11-10T12:00:00.000Z"
+  },
+  "opening_quantity": 646,
+  "quantity_transferred": 186,
+  "quantity_available": 460,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-07-03T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000008"
+  },
+  "warehouse_stock_id": 8,
+  "medicine_id": 8,
+  "batch_number": "PR260008",
+  "expiry_date": {
+    "$date": "2027-09-09T12:00:00.000Z"
+  },
+  "opening_quantity": 590,
+  "quantity_transferred": 192,
+  "quantity_available": 398,
+  "purchase_price": 220,
+  "updated_at": {
+    "$date": "2026-05-22T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000009"
+  },
+  "warehouse_stock_id": 9,
+  "medicine_id": 9,
+  "batch_number": "PR260009",
+  "expiry_date": {
+    "$date": "2028-05-01T12:00:00.000Z"
+  },
+  "opening_quantity": 655,
+  "quantity_transferred": 101,
+  "quantity_available": 554,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-06-04T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000000a"
+  },
+  "warehouse_stock_id": 10,
+  "medicine_id": 10,
+  "batch_number": "PR260010",
+  "expiry_date": {
+    "$date": "2027-04-14T12:00:00.000Z"
+  },
+  "opening_quantity": 1088,
+  "quantity_transferred": 199,
+  "quantity_available": 889,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-07-11T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000000b"
+  },
+  "warehouse_stock_id": 11,
+  "medicine_id": 11,
+  "batch_number": "AN260011",
+  "expiry_date": {
+    "$date": "2026-09-18T12:00:00.000Z"
+  },
+  "opening_quantity": 1067,
+  "quantity_transferred": 190,
+  "quantity_available": 877,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-07-18T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000000c"
+  },
+  "warehouse_stock_id": 12,
+  "medicine_id": 12,
+  "batch_number": "AN260012",
+  "expiry_date": {
+    "$date": "2028-08-22T12:00:00.000Z"
+  },
+  "opening_quantity": 237,
+  "quantity_transferred": 173,
+  "quantity_available": 64,
+  "purchase_price": 2600,
+  "updated_at": {
+    "$date": "2026-05-21T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000000d"
+  },
+  "warehouse_stock_id": 13,
+  "medicine_id": 13,
+  "batch_number": "AN260013",
+  "expiry_date": {
+    "$date": "2027-02-08T12:00:00.000Z"
+  },
+  "opening_quantity": 768,
+  "quantity_transferred": 45,
+  "quantity_available": 723,
+  "purchase_price": 850,
+  "updated_at": {
+    "$date": "2026-07-23T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000000e"
+  },
+  "warehouse_stock_id": 14,
+  "medicine_id": 14,
+  "batch_number": "AN260014",
+  "expiry_date": {
+    "$date": "2028-12-02T12:00:00.000Z"
+  },
+  "opening_quantity": 452,
+  "quantity_transferred": 98,
+  "quantity_available": 354,
+  "purchase_price": 900,
+  "updated_at": {
+    "$date": "2026-06-07T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000000f"
+  },
+  "warehouse_stock_id": 15,
+  "medicine_id": 15,
+  "batch_number": "AN260015",
+  "expiry_date": {
+    "$date": "2028-06-23T12:00:00.000Z"
+  },
+  "opening_quantity": 338,
+  "quantity_transferred": 104,
+  "quantity_available": 234,
+  "purchase_price": 750,
+  "updated_at": {
+    "$date": "2026-07-09T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000010"
+  },
+  "warehouse_stock_id": 16,
+  "medicine_id": 16,
+  "batch_number": "AN260016",
+  "expiry_date": {
+    "$date": "2028-07-06T12:00:00.000Z"
+  },
+  "opening_quantity": 591,
+  "quantity_transferred": 117,
+  "quantity_available": 474,
+  "purchase_price": 350,
+  "updated_at": {
+    "$date": "2026-06-09T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000011"
+  },
+  "warehouse_stock_id": 17,
+  "medicine_id": 17,
+  "batch_number": "AN260017",
+  "expiry_date": {
+    "$date": "2025-07-19T12:00:00.000Z"
+  },
+  "opening_quantity": 944,
+  "quantity_transferred": 47,
+  "quantity_available": 897,
+  "purchase_price": 300,
+  "updated_at": {
+    "$date": "2026-06-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000012"
+  },
+  "warehouse_stock_id": 18,
+  "medicine_id": 18,
+  "batch_number": "AN260018",
+  "expiry_date": {
+    "$date": "2028-07-16T12:00:00.000Z"
+  },
+  "opening_quantity": 968,
+  "quantity_transferred": 197,
+  "quantity_available": 771,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-06T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000013"
+  },
+  "warehouse_stock_id": 19,
+  "medicine_id": 19,
+  "batch_number": "AN260019",
+  "expiry_date": {
+    "$date": "2028-07-01T12:00:00.000Z"
+  },
+  "opening_quantity": 211,
+  "quantity_transferred": 48,
+  "quantity_available": 163,
+  "purchase_price": 150,
+  "updated_at": {
+    "$date": "2026-05-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000014"
+  },
+  "warehouse_stock_id": 20,
+  "medicine_id": 20,
+  "batch_number": "AN260020",
+  "expiry_date": {
+    "$date": "2028-04-22T12:00:00.000Z"
+  },
+  "opening_quantity": 534,
+  "quantity_transferred": 96,
+  "quantity_available": 438,
+  "purchase_price": 300,
+  "updated_at": {
+    "$date": "2026-05-22T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000015"
+  },
+  "warehouse_stock_id": 21,
+  "medicine_id": 21,
+  "batch_number": "DH260021",
+  "expiry_date": {
+    "$date": "2028-09-08T12:00:00.000Z"
+  },
+  "opening_quantity": 240,
+  "quantity_transferred": 77,
+  "quantity_available": 163,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-16T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000016"
+  },
+  "warehouse_stock_id": 22,
+  "medicine_id": 22,
+  "batch_number": "DH260022",
+  "expiry_date": {
+    "$date": "2026-09-05T12:00:00.000Z"
+  },
+  "opening_quantity": 990,
+  "quantity_transferred": 111,
+  "quantity_available": 879,
+  "purchase_price": 220,
+  "updated_at": {
+    "$date": "2026-05-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000017"
+  },
+  "warehouse_stock_id": 23,
+  "medicine_id": 23,
+  "batch_number": "DH260023",
+  "expiry_date": {
+    "$date": "2028-10-01T12:00:00.000Z"
+  },
+  "opening_quantity": 976,
+  "quantity_transferred": 135,
+  "quantity_available": 841,
+  "purchase_price": 160,
+  "updated_at": {
+    "$date": "2026-07-11T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000018"
+  },
+  "warehouse_stock_id": 24,
+  "medicine_id": 24,
+  "batch_number": "DH260024",
+  "expiry_date": {
+    "$date": "2028-10-12T12:00:00.000Z"
+  },
+  "opening_quantity": 296,
+  "quantity_transferred": 236,
+  "quantity_available": 60,
+  "purchase_price": 2400,
+  "updated_at": {
+    "$date": "2026-05-15T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000019"
+  },
+  "warehouse_stock_id": 25,
+  "medicine_id": 25,
+  "batch_number": "DH260025",
+  "expiry_date": {
+    "$date": "2027-05-25T12:00:00.000Z"
+  },
+  "opening_quantity": 457,
+  "quantity_transferred": 227,
+  "quantity_available": 230,
+  "purchase_price": 350,
+  "updated_at": {
+    "$date": "2026-06-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000001a"
+  },
+  "warehouse_stock_id": 26,
+  "medicine_id": 26,
+  "batch_number": "DH260026",
+  "expiry_date": {
+    "$date": "2027-07-30T12:00:00.000Z"
+  },
+  "opening_quantity": 963,
+  "quantity_transferred": 197,
+  "quantity_available": 766,
+  "purchase_price": 150,
+  "updated_at": {
+    "$date": "2026-06-18T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000001b"
+  },
+  "warehouse_stock_id": 27,
+  "medicine_id": 27,
+  "batch_number": "DH260027",
+  "expiry_date": {
+    "$date": "2028-12-05T12:00:00.000Z"
+  },
+  "opening_quantity": 545,
+  "quantity_transferred": 43,
+  "quantity_available": 502,
+  "purchase_price": 300,
+  "updated_at": {
+    "$date": "2026-07-05T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000001c"
+  },
+  "warehouse_stock_id": 28,
+  "medicine_id": 28,
+  "batch_number": "DH260028",
+  "expiry_date": {
+    "$date": "2028-08-29T12:00:00.000Z"
+  },
+  "opening_quantity": 520,
+  "quantity_transferred": 119,
+  "quantity_available": 401,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-05-20T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000001d"
+  },
+  "warehouse_stock_id": 29,
+  "medicine_id": 29,
+  "batch_number": "DH260029",
+  "expiry_date": {
+    "$date": "2028-10-28T12:00:00.000Z"
+  },
+  "opening_quantity": 394,
+  "quantity_transferred": 216,
+  "quantity_available": 178,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-05-01T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000001e"
+  },
+  "warehouse_stock_id": 30,
+  "medicine_id": 30,
+  "batch_number": "DH260030",
+  "expiry_date": {
+    "$date": "2028-03-14T12:00:00.000Z"
+  },
+  "opening_quantity": 369,
+  "quantity_transferred": 31,
+  "quantity_available": 338,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-07-02T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000001f"
+  },
+  "warehouse_stock_id": 31,
+  "medicine_id": 31,
+  "batch_number": "HB260031",
+  "expiry_date": {
+    "$date": "2027-10-16T12:00:00.000Z"
+  },
+  "opening_quantity": 933,
+  "quantity_transferred": 122,
+  "quantity_available": 811,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-05-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000020"
+  },
+  "warehouse_stock_id": 32,
+  "medicine_id": 32,
+  "batch_number": "HB260032",
+  "expiry_date": {
+    "$date": "2027-06-01T12:00:00.000Z"
+  },
+  "opening_quantity": 796,
+  "quantity_transferred": 239,
+  "quantity_available": 557,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000021"
+  },
+  "warehouse_stock_id": 33,
+  "medicine_id": 33,
+  "batch_number": "HB260033",
+  "expiry_date": {
+    "$date": "2026-10-06T12:00:00.000Z"
+  },
+  "opening_quantity": 396,
+  "quantity_transferred": 156,
+  "quantity_available": 240,
+  "purchase_price": 220,
+  "updated_at": {
+    "$date": "2026-06-28T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000022"
+  },
+  "warehouse_stock_id": 34,
+  "medicine_id": 34,
+  "batch_number": "HB260034",
+  "expiry_date": {
+    "$date": "2025-12-21T12:00:00.000Z"
+  },
+  "opening_quantity": 1032,
+  "quantity_transferred": 183,
+  "quantity_available": 849,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-06-30T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000023"
+  },
+  "warehouse_stock_id": 35,
+  "medicine_id": 35,
+  "batch_number": "HB260035",
+  "expiry_date": {
+    "$date": "2027-12-06T12:00:00.000Z"
+  },
+  "opening_quantity": 910,
+  "quantity_transferred": 46,
+  "quantity_available": 864,
+  "purchase_price": 140,
+  "updated_at": {
+    "$date": "2026-07-10T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000024"
+  },
+  "warehouse_stock_id": 36,
+  "medicine_id": 36,
+  "batch_number": "HB260036",
+  "expiry_date": {
+    "$date": "2028-02-02T12:00:00.000Z"
+  },
+  "opening_quantity": 592,
+  "quantity_transferred": 79,
+  "quantity_available": 513,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-02T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000025"
+  },
+  "warehouse_stock_id": 37,
+  "medicine_id": 37,
+  "batch_number": "HB260037",
+  "expiry_date": {
+    "$date": "2028-01-17T12:00:00.000Z"
+  },
+  "opening_quantity": 524,
+  "quantity_transferred": 178,
+  "quantity_available": 346,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-06-21T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000026"
+  },
+  "warehouse_stock_id": 38,
+  "medicine_id": 38,
+  "batch_number": "HB260038",
+  "expiry_date": {
+    "$date": "2028-05-03T12:00:00.000Z"
+  },
+  "opening_quantity": 724,
+  "quantity_transferred": 143,
+  "quantity_available": 581,
+  "purchase_price": 130,
+  "updated_at": {
+    "$date": "2026-06-14T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000027"
+  },
+  "warehouse_stock_id": 39,
+  "medicine_id": 39,
+  "batch_number": "HB260039",
+  "expiry_date": {
+    "$date": "2028-12-05T12:00:00.000Z"
+  },
+  "opening_quantity": 698,
+  "quantity_transferred": 96,
+  "quantity_available": 602,
+  "purchase_price": 300,
+  "updated_at": {
+    "$date": "2026-05-28T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000028"
+  },
+  "warehouse_stock_id": 40,
+  "medicine_id": 40,
+  "batch_number": "HB260040",
+  "expiry_date": {
+    "$date": "2027-02-21T12:00:00.000Z"
+  },
+  "opening_quantity": 357,
+  "quantity_transferred": 202,
+  "quantity_available": 155,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-07-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000029"
+  },
+  "warehouse_stock_id": 41,
+  "medicine_id": 41,
+  "batch_number": "DB260041",
+  "expiry_date": {
+    "$date": "2028-05-11T12:00:00.000Z"
+  },
+  "opening_quantity": 438,
+  "quantity_transferred": 226,
+  "quantity_available": 212,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-05-16T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000002a"
+  },
+  "warehouse_stock_id": 42,
+  "medicine_id": 42,
+  "batch_number": "DB260042",
+  "expiry_date": {
+    "$date": "2027-04-25T12:00:00.000Z"
+  },
+  "opening_quantity": 986,
+  "quantity_transferred": 196,
+  "quantity_available": 790,
+  "purchase_price": 170,
+  "updated_at": {
+    "$date": "2026-04-30T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000002b"
+  },
+  "warehouse_stock_id": 43,
+  "medicine_id": 43,
+  "batch_number": "DB260043",
+  "expiry_date": {
+    "$date": "2027-12-01T12:00:00.000Z"
+  },
+  "opening_quantity": 388,
+  "quantity_transferred": 67,
+  "quantity_available": 321,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-11T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000002c"
+  },
+  "warehouse_stock_id": 44,
+  "medicine_id": 44,
+  "batch_number": "DB260044",
+  "expiry_date": {
+    "$date": "2026-09-10T12:00:00.000Z"
+  },
+  "opening_quantity": 780,
+  "quantity_transferred": 97,
+  "quantity_available": 683,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-05-23T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000002d"
+  },
+  "warehouse_stock_id": 45,
+  "medicine_id": 45,
+  "batch_number": "DB260045",
+  "expiry_date": {
+    "$date": "2027-05-04T12:00:00.000Z"
+  },
+  "opening_quantity": 305,
+  "quantity_transferred": 42,
+  "quantity_available": 263,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-14T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000002e"
+  },
+  "warehouse_stock_id": 46,
+  "medicine_id": 46,
+  "batch_number": "DB260046",
+  "expiry_date": {
+    "$date": "2027-04-17T12:00:00.000Z"
+  },
+  "opening_quantity": 340,
+  "quantity_transferred": 100,
+  "quantity_available": 240,
+  "purchase_price": 950,
+  "updated_at": {
+    "$date": "2026-06-05T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000002f"
+  },
+  "warehouse_stock_id": 47,
+  "medicine_id": 47,
+  "batch_number": "DB260047",
+  "expiry_date": {
+    "$date": "2028-02-02T12:00:00.000Z"
+  },
+  "opening_quantity": 496,
+  "quantity_transferred": 123,
+  "quantity_available": 373,
+  "purchase_price": 1000,
+  "updated_at": {
+    "$date": "2026-05-06T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000030"
+  },
+  "warehouse_stock_id": 48,
+  "medicine_id": 48,
+  "batch_number": "DB260048",
+  "expiry_date": {
+    "$date": "2028-03-31T12:00:00.000Z"
+  },
+  "opening_quantity": 523,
+  "quantity_transferred": 69,
+  "quantity_available": 0,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-07-05T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000031"
+  },
+  "warehouse_stock_id": 49,
+  "medicine_id": 49,
+  "batch_number": "DB260049",
+  "expiry_date": {
+    "$date": "2028-07-16T12:00:00.000Z"
+  },
+  "opening_quantity": 112,
+  "quantity_transferred": 38,
+  "quantity_available": 74,
+  "purchase_price": 12000,
+  "updated_at": {
+    "$date": "2026-06-14T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000032"
+  },
+  "warehouse_stock_id": 50,
+  "medicine_id": 50,
+  "batch_number": "DB260050",
+  "expiry_date": {
+    "$date": "2027-04-22T12:00:00.000Z"
+  },
+  "opening_quantity": 204,
+  "quantity_transferred": 114,
+  "quantity_available": 90,
+  "purchase_price": 12000,
+  "updated_at": {
+    "$date": "2026-07-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000033"
+  },
+  "warehouse_stock_id": 51,
+  "medicine_id": 51,
+  "batch_number": "RS260051",
+  "expiry_date": {
+    "$date": "2025-03-20T12:00:00.000Z"
+  },
+  "opening_quantity": 304,
+  "quantity_transferred": 209,
+  "quantity_available": 95,
+  "purchase_price": 5500,
+  "updated_at": {
+    "$date": "2026-07-03T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000034"
+  },
+  "warehouse_stock_id": 52,
+  "medicine_id": 52,
+  "batch_number": "RS260052",
+  "expiry_date": {
+    "$date": "2027-03-09T12:00:00.000Z"
+  },
+  "opening_quantity": 121,
+  "quantity_transferred": 50,
+  "quantity_available": 71,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-07-16T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000035"
+  },
+  "warehouse_stock_id": 53,
+  "medicine_id": 53,
+  "batch_number": "RS260053",
+  "expiry_date": {
+    "$date": "2028-05-09T12:00:00.000Z"
+  },
+  "opening_quantity": 218,
+  "quantity_transferred": 171,
+  "quantity_available": 47,
+  "purchase_price": 11000,
+  "updated_at": {
+    "$date": "2026-05-31T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000036"
+  },
+  "warehouse_stock_id": 54,
+  "medicine_id": 54,
+  "batch_number": "RS260054",
+  "expiry_date": {
+    "$date": "2028-10-24T12:00:00.000Z"
+  },
+  "opening_quantity": 249,
+  "quantity_transferred": 143,
+  "quantity_available": 106,
+  "purchase_price": 8500,
+  "updated_at": {
+    "$date": "2026-06-16T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000037"
+  },
+  "warehouse_stock_id": 55,
+  "medicine_id": 55,
+  "batch_number": "RS260055",
+  "expiry_date": {
+    "$date": "2026-08-17T12:00:00.000Z"
+  },
+  "opening_quantity": 648,
+  "quantity_transferred": 111,
+  "quantity_available": 437,
+  "purchase_price": 350,
+  "updated_at": {
+    "$date": "2026-07-27T17:25:12.033Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000038"
+  },
+  "warehouse_stock_id": 56,
+  "medicine_id": 56,
+  "batch_number": "RS260056",
+  "expiry_date": {
+    "$date": "2027-04-28T12:00:00.000Z"
+  },
+  "opening_quantity": 792,
+  "quantity_transferred": 141,
+  "quantity_available": 651,
+  "purchase_price": 150,
+  "updated_at": {
+    "$date": "2026-05-09T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000039"
+  },
+  "warehouse_stock_id": 57,
+  "medicine_id": 57,
+  "batch_number": "RS260057",
+  "expiry_date": {
+    "$date": "2027-09-30T12:00:00.000Z"
+  },
+  "opening_quantity": 283,
+  "quantity_transferred": 212,
+  "quantity_available": 71,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-06-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000003a"
+  },
+  "warehouse_stock_id": 58,
+  "medicine_id": 58,
+  "batch_number": "RS260058",
+  "expiry_date": {
+    "$date": "2027-07-30T12:00:00.000Z"
+  },
+  "opening_quantity": 182,
+  "quantity_transferred": 156,
+  "quantity_available": 26,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-04-29T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000003b"
+  },
+  "warehouse_stock_id": 59,
+  "medicine_id": 59,
+  "batch_number": "RS260059",
+  "expiry_date": {
+    "$date": "2028-01-24T12:00:00.000Z"
+  },
+  "opening_quantity": 1032,
+  "quantity_transferred": 235,
+  "quantity_available": 797,
+  "purchase_price": 450,
+  "updated_at": {
+    "$date": "2026-07-06T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000003c"
+  },
+  "warehouse_stock_id": 60,
+  "medicine_id": 60,
+  "batch_number": "RS260060",
+  "expiry_date": {
+    "$date": "2027-10-13T12:00:00.000Z"
+  },
+  "opening_quantity": 713,
+  "quantity_transferred": 202,
+  "quantity_available": 511,
+  "purchase_price": 220,
+  "updated_at": {
+    "$date": "2026-05-22T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000003d"
+  },
+  "warehouse_stock_id": 61,
+  "medicine_id": 61,
+  "batch_number": "AL260061",
+  "expiry_date": {
+    "$date": "2027-08-17T12:00:00.000Z"
+  },
+  "opening_quantity": 603,
+  "quantity_transferred": 39,
+  "quantity_available": 564,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-05-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000003e"
+  },
+  "warehouse_stock_id": 62,
+  "medicine_id": 62,
+  "batch_number": "AL260062",
+  "expiry_date": {
+    "$date": "2028-05-04T12:00:00.000Z"
+  },
+  "opening_quantity": 355,
+  "quantity_transferred": 90,
+  "quantity_available": 265,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-05-28T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000003f"
+  },
+  "warehouse_stock_id": 63,
+  "medicine_id": 63,
+  "batch_number": "AL260063",
+  "expiry_date": {
+    "$date": "2027-08-31T12:00:00.000Z"
+  },
+  "opening_quantity": 462,
+  "quantity_transferred": 154,
+  "quantity_available": 308,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-06-14T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000040"
+  },
+  "warehouse_stock_id": 64,
+  "medicine_id": 64,
+  "batch_number": "AL260064",
+  "expiry_date": {
+    "$date": "2027-10-28T12:00:00.000Z"
+  },
+  "opening_quantity": 635,
+  "quantity_transferred": 170,
+  "quantity_available": 465,
+  "purchase_price": 60,
+  "updated_at": {
+    "$date": "2026-06-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000041"
+  },
+  "warehouse_stock_id": 65,
+  "medicine_id": 65,
+  "batch_number": "AL260065",
+  "expiry_date": {
+    "$date": "2027-05-05T12:00:00.000Z"
+  },
+  "opening_quantity": 744,
+  "quantity_transferred": 158,
+  "quantity_available": 586,
+  "purchase_price": 130,
+  "updated_at": {
+    "$date": "2026-07-05T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000042"
+  },
+  "warehouse_stock_id": 66,
+  "medicine_id": 66,
+  "batch_number": "AL260066",
+  "expiry_date": {
+    "$date": "2026-09-28T12:00:00.000Z"
+  },
+  "opening_quantity": 134,
+  "quantity_transferred": 104,
+  "quantity_available": 30,
+  "purchase_price": 1600,
+  "updated_at": {
+    "$date": "2026-07-25T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000043"
+  },
+  "warehouse_stock_id": 67,
+  "medicine_id": 67,
+  "batch_number": "AL260067",
+  "expiry_date": {
+    "$date": "2027-06-21T12:00:00.000Z"
+  },
+  "opening_quantity": 193,
+  "quantity_transferred": 30,
+  "quantity_available": 163,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-06-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000044"
+  },
+  "warehouse_stock_id": 68,
+  "medicine_id": 68,
+  "batch_number": "AL260068",
+  "expiry_date": {
+    "$date": "2025-11-03T12:00:00.000Z"
+  },
+  "opening_quantity": 939,
+  "quantity_transferred": 164,
+  "quantity_available": 775,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-05-12T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000045"
+  },
+  "warehouse_stock_id": 69,
+  "medicine_id": 69,
+  "batch_number": "AL260069",
+  "expiry_date": {
+    "$date": "2028-08-24T12:00:00.000Z"
+  },
+  "opening_quantity": 176,
+  "quantity_transferred": 81,
+  "quantity_available": 95,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-05-25T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000046"
+  },
+  "warehouse_stock_id": 70,
+  "medicine_id": 70,
+  "batch_number": "AL260070",
+  "expiry_date": {
+    "$date": "2028-06-30T12:00:00.000Z"
+  },
+  "opening_quantity": 159,
+  "quantity_transferred": 101,
+  "quantity_available": 58,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-06-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000047"
+  },
+  "warehouse_stock_id": 71,
+  "medicine_id": 71,
+  "batch_number": "VT260071",
+  "expiry_date": {
+    "$date": "2027-10-11T12:00:00.000Z"
+  },
+  "opening_quantity": 908,
+  "quantity_transferred": 212,
+  "quantity_available": 696,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-05-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000048"
+  },
+  "warehouse_stock_id": 72,
+  "medicine_id": 72,
+  "batch_number": "VT260072",
+  "expiry_date": {
+    "$date": "2028-11-16T12:00:00.000Z"
+  },
+  "opening_quantity": 774,
+  "quantity_transferred": 186,
+  "quantity_available": 588,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-06-18T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000049"
+  },
+  "warehouse_stock_id": 73,
+  "medicine_id": 73,
+  "batch_number": "VT260073",
+  "expiry_date": {
+    "$date": "2027-10-20T12:00:00.000Z"
+  },
+  "opening_quantity": 387,
+  "quantity_transferred": 42,
+  "quantity_available": 345,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-07-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000004a"
+  },
+  "warehouse_stock_id": 74,
+  "medicine_id": 74,
+  "batch_number": "VT260074",
+  "expiry_date": {
+    "$date": "2028-10-13T12:00:00.000Z"
+  },
+  "opening_quantity": 562,
+  "quantity_transferred": 229,
+  "quantity_available": 333,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-07-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000004b"
+  },
+  "warehouse_stock_id": 75,
+  "medicine_id": 75,
+  "batch_number": "VT260075",
+  "expiry_date": {
+    "$date": "2028-11-23T12:00:00.000Z"
+  },
+  "opening_quantity": 961,
+  "quantity_transferred": 160,
+  "quantity_available": 801,
+  "purchase_price": 150,
+  "updated_at": {
+    "$date": "2026-06-20T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000004c"
+  },
+  "warehouse_stock_id": 76,
+  "medicine_id": 76,
+  "batch_number": "VT260076",
+  "expiry_date": {
+    "$date": "2028-07-21T12:00:00.000Z"
+  },
+  "opening_quantity": 526,
+  "quantity_transferred": 56,
+  "quantity_available": 470,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-07-27T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000004d"
+  },
+  "warehouse_stock_id": 77,
+  "medicine_id": 77,
+  "batch_number": "VT260077",
+  "expiry_date": {
+    "$date": "2026-08-20T12:00:00.000Z"
+  },
+  "opening_quantity": 961,
+  "quantity_transferred": 159,
+  "quantity_available": 802,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-07-23T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000004e"
+  },
+  "warehouse_stock_id": 78,
+  "medicine_id": 78,
+  "batch_number": "VT260078",
+  "expiry_date": {
+    "$date": "2028-10-27T12:00:00.000Z"
+  },
+  "opening_quantity": 825,
+  "quantity_transferred": 175,
+  "quantity_available": 650,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-06-02T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000004f"
+  },
+  "warehouse_stock_id": 79,
+  "medicine_id": 79,
+  "batch_number": "VT260079",
+  "expiry_date": {
+    "$date": "2028-10-26T12:00:00.000Z"
+  },
+  "opening_quantity": 730,
+  "quantity_transferred": 62,
+  "quantity_available": 668,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-06-27T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000050"
+  },
+  "warehouse_stock_id": 80,
+  "medicine_id": 80,
+  "batch_number": "VT260080",
+  "expiry_date": {
+    "$date": "2028-08-15T12:00:00.000Z"
+  },
+  "opening_quantity": 190,
+  "quantity_transferred": 117,
+  "quantity_available": 73,
+  "purchase_price": 2500,
+  "updated_at": {
+    "$date": "2026-07-09T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000051"
+  },
+  "warehouse_stock_id": 81,
+  "medicine_id": 81,
+  "batch_number": "SC260081",
+  "expiry_date": {
+    "$date": "2027-07-30T12:00:00.000Z"
+  },
+  "opening_quantity": 325,
+  "quantity_transferred": 205,
+  "quantity_available": 120,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-05-02T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000052"
+  },
+  "warehouse_stock_id": 82,
+  "medicine_id": 82,
+  "batch_number": "SC260082",
+  "expiry_date": {
+    "$date": "2028-06-24T12:00:00.000Z"
+  },
+  "opening_quantity": 299,
+  "quantity_transferred": 199,
+  "quantity_available": 100,
+  "purchase_price": 2000,
+  "updated_at": {
+    "$date": "2026-05-03T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000053"
+  },
+  "warehouse_stock_id": 83,
+  "medicine_id": 83,
+  "batch_number": "SC260083",
+  "expiry_date": {
+    "$date": "2028-09-11T12:00:00.000Z"
+  },
+  "opening_quantity": 271,
+  "quantity_transferred": 244,
+  "quantity_available": 27,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-07-11T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000054"
+  },
+  "warehouse_stock_id": 84,
+  "medicine_id": 84,
+  "batch_number": "SC260084",
+  "expiry_date": {
+    "$date": "2027-04-04T12:00:00.000Z"
+  },
+  "opening_quantity": 315,
+  "quantity_transferred": 234,
+  "quantity_available": 81,
+  "purchase_price": 3500,
+  "updated_at": {
+    "$date": "2026-06-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000055"
+  },
+  "warehouse_stock_id": 85,
+  "medicine_id": 85,
+  "batch_number": "SC260085",
+  "expiry_date": {
+    "$date": "2026-03-08T12:00:00.000Z"
+  },
+  "opening_quantity": 157,
+  "quantity_transferred": 76,
+  "quantity_available": 81,
+  "purchase_price": 3800,
+  "updated_at": {
+    "$date": "2026-05-21T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000056"
+  },
+  "warehouse_stock_id": 86,
+  "medicine_id": 86,
+  "batch_number": "SC260086",
+  "expiry_date": {
+    "$date": "2027-03-13T12:00:00.000Z"
+  },
+  "opening_quantity": 264,
+  "quantity_transferred": 178,
+  "quantity_available": 86,
+  "purchase_price": 3000,
+  "updated_at": {
+    "$date": "2026-05-08T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000057"
+  },
+  "warehouse_stock_id": 87,
+  "medicine_id": 87,
+  "batch_number": "SC260087",
+  "expiry_date": {
+    "$date": "2027-09-06T12:00:00.000Z"
+  },
+  "opening_quantity": 265,
+  "quantity_transferred": 176,
+  "quantity_available": 89,
+  "purchase_price": 3000,
+  "updated_at": {
+    "$date": "2026-06-04T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000058"
+  },
+  "warehouse_stock_id": 88,
+  "medicine_id": 88,
+  "batch_number": "SC260088",
+  "expiry_date": {
+    "$date": "2026-10-19T12:00:00.000Z"
+  },
+  "opening_quantity": 220,
+  "quantity_transferred": 149,
+  "quantity_available": 71,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-05-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000059"
+  },
+  "warehouse_stock_id": 89,
+  "medicine_id": 89,
+  "batch_number": "SC260089",
+  "expiry_date": {
+    "$date": "2028-11-18T12:00:00.000Z"
+  },
+  "opening_quantity": 302,
+  "quantity_transferred": 220,
+  "quantity_available": 82,
+  "purchase_price": 3200,
+  "updated_at": {
+    "$date": "2026-06-17T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000005a"
+  },
+  "warehouse_stock_id": 90,
+  "medicine_id": 90,
+  "batch_number": "SC260090",
+  "expiry_date": {
+    "$date": "2027-08-09T12:00:00.000Z"
+  },
+  "opening_quantity": 286,
+  "quantity_transferred": 194,
+  "quantity_available": 92,
+  "purchase_price": 4500,
+  "updated_at": {
+    "$date": "2026-07-05T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000005b"
+  },
+  "warehouse_stock_id": 91,
+  "medicine_id": 91,
+  "batch_number": "EE260091",
+  "expiry_date": {
+    "$date": "2027-05-19T12:00:00.000Z"
+  },
+  "opening_quantity": 223,
+  "quantity_transferred": 126,
+  "quantity_available": 97,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-07-19T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000005c"
+  },
+  "warehouse_stock_id": 92,
+  "medicine_id": 92,
+  "batch_number": "EE260092",
+  "expiry_date": {
+    "$date": "2028-05-30T12:00:00.000Z"
+  },
+  "opening_quantity": 182,
+  "quantity_transferred": 120,
+  "quantity_available": 62,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-06-15T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000005d"
+  },
+  "warehouse_stock_id": 93,
+  "medicine_id": 93,
+  "batch_number": "EE260093",
+  "expiry_date": {
+    "$date": "2029-01-01T12:00:00.000Z"
+  },
+  "opening_quantity": 150,
+  "quantity_transferred": 88,
+  "quantity_available": 62,
+  "purchase_price": 2500,
+  "updated_at": {
+    "$date": "2026-05-25T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000005e"
+  },
+  "warehouse_stock_id": 94,
+  "medicine_id": 94,
+  "batch_number": "EE260094",
+  "expiry_date": {
+    "$date": "2028-06-14T12:00:00.000Z"
+  },
+  "opening_quantity": 235,
+  "quantity_transferred": 193,
+  "quantity_available": 42,
+  "purchase_price": 2800,
+  "updated_at": {
+    "$date": "2026-05-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000005f"
+  },
+  "warehouse_stock_id": 95,
+  "medicine_id": 95,
+  "batch_number": "EE260095",
+  "expiry_date": {
+    "$date": "2028-10-18T12:00:00.000Z"
+  },
+  "opening_quantity": 135,
+  "quantity_transferred": 66,
+  "quantity_available": 69,
+  "purchase_price": 3500,
+  "updated_at": {
+    "$date": "2026-06-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000060"
+  },
+  "warehouse_stock_id": 96,
+  "medicine_id": 96,
+  "batch_number": "EE260096",
+  "expiry_date": {
+    "$date": "2027-12-03T12:00:00.000Z"
+  },
+  "opening_quantity": 200,
+  "quantity_transferred": 106,
+  "quantity_available": 94,
+  "purchase_price": 2500,
+  "updated_at": {
+    "$date": "2026-05-26T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000061"
+  },
+  "warehouse_stock_id": 97,
+  "medicine_id": 97,
+  "batch_number": "EE260097",
+  "expiry_date": {
+    "$date": "2027-02-22T12:00:00.000Z"
+  },
+  "opening_quantity": 262,
+  "quantity_transferred": 184,
+  "quantity_available": 78,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-05-29T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000062"
+  },
+  "warehouse_stock_id": 98,
+  "medicine_id": 98,
+  "batch_number": "EE260098",
+  "expiry_date": {
+    "$date": "2027-07-04T12:00:00.000Z"
+  },
+  "opening_quantity": 63,
+  "quantity_transferred": 32,
+  "quantity_available": 31,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-05-27T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000063"
+  },
+  "warehouse_stock_id": 99,
+  "medicine_id": 99,
+  "batch_number": "EE260099",
+  "expiry_date": {
+    "$date": "2026-09-19T12:00:00.000Z"
+  },
+  "opening_quantity": 197,
+  "quantity_transferred": 111,
+  "quantity_available": 86,
+  "purchase_price": 1600,
+  "updated_at": {
+    "$date": "2026-04-28T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000064"
+  },
+  "warehouse_stock_id": 100,
+  "medicine_id": 100,
+  "batch_number": "EE260100",
+  "expiry_date": {
+    "$date": "2028-02-22T12:00:00.000Z"
+  },
+  "opening_quantity": 125,
+  "quantity_transferred": 50,
+  "quantity_available": 75,
+  "purchase_price": 1700,
+  "updated_at": {
+    "$date": "2026-04-30T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000065"
+  },
+  "warehouse_stock_id": 101,
+  "medicine_id": 101,
+  "batch_number": "HE260101",
+  "expiry_date": {
+    "$date": "2028-05-21T12:00:00.000Z"
+  },
+  "opening_quantity": 920,
+  "quantity_transferred": 34,
+  "quantity_available": 886,
+  "purchase_price": 120,
+  "updated_at": {
+    "$date": "2026-07-04T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000066"
+  },
+  "warehouse_stock_id": 102,
+  "medicine_id": 102,
+  "batch_number": "HE260102",
+  "expiry_date": {
+    "$date": "2025-09-19T12:00:00.000Z"
+  },
+  "opening_quantity": 459,
+  "quantity_transferred": 106,
+  "quantity_available": 353,
+  "purchase_price": 100,
+  "updated_at": {
+    "$date": "2026-07-18T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000067"
+  },
+  "warehouse_stock_id": 103,
+  "medicine_id": 103,
+  "batch_number": "HE260103",
+  "expiry_date": {
+    "$date": "2027-11-04T12:00:00.000Z"
+  },
+  "opening_quantity": 265,
+  "quantity_transferred": 176,
+  "quantity_available": 89,
+  "purchase_price": 3000,
+  "updated_at": {
+    "$date": "2026-05-26T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000068"
+  },
+  "warehouse_stock_id": 104,
+  "medicine_id": 104,
+  "batch_number": "HE260104",
+  "expiry_date": {
+    "$date": "2027-02-27T12:00:00.000Z"
+  },
+  "opening_quantity": 441,
+  "quantity_transferred": 146,
+  "quantity_available": 195,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-08-05T06:42:52.586Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000069"
+  },
+  "warehouse_stock_id": 105,
+  "medicine_id": 105,
+  "batch_number": "HE260105",
+  "expiry_date": {
+    "$date": "2027-11-02T12:00:00.000Z"
+  },
+  "opening_quantity": 256,
+  "quantity_transferred": 97,
+  "quantity_available": 159,
+  "purchase_price": 220,
+  "updated_at": {
+    "$date": "2026-06-11T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000006a"
+  },
+  "warehouse_stock_id": 106,
+  "medicine_id": 106,
+  "batch_number": "HE260106",
+  "expiry_date": {
+    "$date": "2027-08-29T12:00:00.000Z"
+  },
+  "opening_quantity": 464,
+  "quantity_transferred": 227,
+  "quantity_available": 237,
+  "purchase_price": 180,
+  "updated_at": {
+    "$date": "2026-05-26T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000006b"
+  },
+  "warehouse_stock_id": 107,
+  "medicine_id": 107,
+  "batch_number": "HE260107",
+  "expiry_date": {
+    "$date": "2027-09-18T12:00:00.000Z"
+  },
+  "opening_quantity": 589,
+  "quantity_transferred": 155,
+  "quantity_available": 434,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-06-24T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000006c"
+  },
+  "warehouse_stock_id": 108,
+  "medicine_id": 108,
+  "batch_number": "HE260108",
+  "expiry_date": {
+    "$date": "2028-11-01T12:00:00.000Z"
+  },
+  "opening_quantity": 1038,
+  "quantity_transferred": 196,
+  "quantity_available": 842,
+  "purchase_price": 450,
+  "updated_at": {
+    "$date": "2026-06-29T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000006d"
+  },
+  "warehouse_stock_id": 109,
+  "medicine_id": 109,
+  "batch_number": "HE260109",
+  "expiry_date": {
+    "$date": "2027-08-01T12:00:00.000Z"
+  },
+  "opening_quantity": 714,
+  "quantity_transferred": 43,
+  "quantity_available": 671,
+  "purchase_price": 300,
+  "updated_at": {
+    "$date": "2026-06-16T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000006e"
+  },
+  "warehouse_stock_id": 110,
+  "medicine_id": 110,
+  "batch_number": "HE260110",
+  "expiry_date": {
+    "$date": "2026-10-08T12:00:00.000Z"
+  },
+  "opening_quantity": 410,
+  "quantity_transferred": 121,
+  "quantity_available": 289,
+  "purchase_price": 900,
+  "updated_at": {
+    "$date": "2026-07-20T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee001000000000000006f"
+  },
+  "warehouse_stock_id": 111,
+  "medicine_id": 111,
+  "batch_number": "WC260111",
+  "expiry_date": {
+    "$date": "2029-01-09T12:00:00.000Z"
+  },
+  "opening_quantity": 449,
+  "quantity_transferred": 210,
+  "quantity_available": 239,
+  "purchase_price": 80,
+  "updated_at": {
+    "$date": "2026-06-11T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000070"
+  },
+  "warehouse_stock_id": 112,
+  "medicine_id": 112,
+  "batch_number": "WC260112",
+  "expiry_date": {
+    "$date": "2028-07-10T12:00:00.000Z"
+  },
+  "opening_quantity": 184,
+  "quantity_transferred": 75,
+  "quantity_available": 109,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-05-19T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000071"
+  },
+  "warehouse_stock_id": 113,
+  "medicine_id": 113,
+  "batch_number": "WC260113",
+  "expiry_date": {
+    "$date": "2027-08-26T12:00:00.000Z"
+  },
+  "opening_quantity": 984,
+  "quantity_transferred": 137,
+  "quantity_available": 847,
+  "purchase_price": 2500,
+  "updated_at": {
+    "$date": "2026-05-13T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000072"
+  },
+  "warehouse_stock_id": 114,
+  "medicine_id": 114,
+  "batch_number": "WC260114",
+  "expiry_date": {
+    "$date": "2028-03-24T12:00:00.000Z"
+  },
+  "opening_quantity": 961,
+  "quantity_transferred": 89,
+  "quantity_available": 872,
+  "purchase_price": 2200,
+  "updated_at": {
+    "$date": "2026-06-09T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000073"
+  },
+  "warehouse_stock_id": 115,
+  "medicine_id": 115,
+  "batch_number": "WC260115",
+  "expiry_date": {
+    "$date": "2027-02-15T12:00:00.000Z"
+  },
+  "opening_quantity": 268,
+  "quantity_transferred": 228,
+  "quantity_available": 40,
+  "purchase_price": 2300,
+  "updated_at": {
+    "$date": "2026-05-07T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000074"
+  },
+  "warehouse_stock_id": 116,
+  "medicine_id": 116,
+  "batch_number": "WC260116",
+  "expiry_date": {
+    "$date": "2027-09-28T12:00:00.000Z"
+  },
+  "opening_quantity": 263,
+  "quantity_transferred": 213,
+  "quantity_available": 50,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-07-04T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000075"
+  },
+  "warehouse_stock_id": 117,
+  "medicine_id": 117,
+  "batch_number": "WC260117",
+  "expiry_date": {
+    "$date": "2027-12-14T12:00:00.000Z"
+  },
+  "opening_quantity": 217,
+  "quantity_transferred": 125,
+  "quantity_available": 92,
+  "purchase_price": 1800,
+  "updated_at": {
+    "$date": "2026-06-27T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000076"
+  },
+  "warehouse_stock_id": 118,
+  "medicine_id": 118,
+  "batch_number": "WC260118",
+  "expiry_date": {
+    "$date": "2028-01-28T12:00:00.000Z"
+  },
+  "opening_quantity": 635,
+  "quantity_transferred": 54,
+  "quantity_available": 581,
+  "purchase_price": 500,
+  "updated_at": {
+    "$date": "2026-06-26T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000077"
+  },
+  "warehouse_stock_id": 119,
+  "medicine_id": 119,
+  "batch_number": "WC260119",
+  "expiry_date": {
+    "$date": "2025-11-25T12:00:00.000Z"
+  },
+  "opening_quantity": 699,
+  "quantity_transferred": 133,
+  "quantity_available": 566,
+  "purchase_price": 250,
+  "updated_at": {
+    "$date": "2026-05-27T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "baaee0010000000000000078"
+  },
+  "warehouse_stock_id": 120,
+  "medicine_id": 120,
+  "batch_number": "WC260120",
+  "expiry_date": {
+    "$date": "2027-10-08T12:00:00.000Z"
+  },
+  "opening_quantity": 173,
+  "quantity_transferred": 69,
+  "quantity_available": 104,
+  "purchase_price": 2800,
+  "updated_at": {
+    "$date": "2026-06-04T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a6784c47b31ab27577a975f"
+  },
+  "warehouse_stock_id": 4,
+  "medicine_id": 1003,
+  "batch_number": "EE260101",
+  "expiry_date": {
+    "$date": "2027-07-27T00:00:00.000Z"
+  },
+  "quantity_available": 37,
+  "purchase_price": 5000,
+  "created_at": {
+    "$date": "2026-07-27T16:18:12.869Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T04:12:21.094Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a6784c47b31ab27577a9763"
+  },
+  "warehouse_stock_id": 5,
+  "medicine_id": 11,
+  "batch_number": "AN260021",
+  "expiry_date": {
+    "$date": "2027-07-27T00:00:00.000Z"
+  },
+  "quantity_available": 500,
+  "purchase_price": 7000,
+  "created_at": {
+    "$date": "2026-07-27T16:18:12.869Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-27T16:18:12.869Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a67933e5b0d1366bbd7f288"
+  },
+  "warehouse_stock_id": 123,
+  "medicine_id": 100,
+  "batch_number": "EE260102",
+  "expiry_date": {
+    "$date": "2027-07-27T00:00:00.000Z"
+  },
+  "quantity_available": 1,
+  "purchase_price": 3000,
+  "created_at": {
+    "$date": "2026-07-27T17:19:58.134Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-27T17:19:58.134Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a709ccc6a053ddbb5902821"
+  },
+  "warehouse_stock_id": 124,
+  "medicine_id": 1004,
+  "batch_number": "SC260091",
+  "expiry_date": {
+    "$date": "2027-08-03T00:00:00.000Z"
+  },
+  "quantity_available": 120,
+  "purchase_price": 10000,
+  "created_at": {
+    "$date": "2026-08-03T13:51:08.021Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-03T13:54:19.119Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b0b6231e8c29cd4828c2"
+  },
+  "warehouse_stock_id": 125,
+  "medicine_id": 48,
+  "batch_number": "DB260052",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 36,
+  "purchase_price": 500,
+  "created_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b76f8e19f802c658ad09"
+  },
+  "warehouse_stock_id": 126,
+  "medicine_id": 1003,
+  "batch_number": "EE260102",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 200,
+  "purchase_price": 6000,
+  "created_at": {
+    "$date": "2026-08-05T04:09:19.904Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T04:09:19.904Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b7b28e19f802c658ad0c"
+  },
+  "warehouse_stock_id": 127,
+  "medicine_id": 1003,
+  "batch_number": "EE260103",
+  "expiry_date": {
+    "$date": "2026-10-07T00:00:00.000Z"
+  },
+  "quantity_available": 50,
+  "purchase_price": 5500,
+  "created_at": {
+    "$date": "2026-08-05T04:10:26.702Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T04:12:21.094Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72da99bc236b77905a1835"
+  },
+  "warehouse_stock_id": 128,
+  "medicine_id": 1005,
+  "batch_number": "HE260111",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 300,
+  "purchase_price": 5000,
+  "created_at": {
+    "$date": "2026-08-05T06:39:21.849Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T06:42:52.586Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72da99bc236b77905a1837"
+  },
+  "warehouse_stock_id": 129,
+  "medicine_id": 57,
+  "batch_number": "RS260061",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 200,
+  "purchase_price": 5000,
+  "created_at": {
+    "$date": "2026-08-05T06:39:21.849Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T06:39:21.849Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733fb41271a4f951a26cfa"
+  },
+  "warehouse_stock_id": 130,
+  "medicine_id": 1006,
+  "batch_number": "AN260022",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 550,
+  "purchase_price": 5000,
+  "created_at": {
+    "$date": "2026-08-05T13:50:44.455Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:38:23.563Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733fd21271a4f951a26cfd"
+  },
+  "warehouse_stock_id": 131,
+  "medicine_id": 1006,
+  "batch_number": "AN260023",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 100,
+  "purchase_price": 5000,
+  "created_at": {
+    "$date": "2026-08-05T13:51:14.736Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:51:14.736Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a7340131271a4f951a26d00"
+  },
+  "warehouse_stock_id": 132,
+  "medicine_id": 11,
+  "batch_number": "AN260024",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_available": 100,
+  "purchase_price": 6000,
+  "created_at": {
+    "$date": "2026-08-05T13:52:19.369Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-05T13:52:19.369Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740ccbab320804d14621d3"
+  },
+  "warehouse_stock_id": 133,
+  "medicine_id": 95,
+  "batch_number": "EE260104",
+  "expiry_date": {
+    "$date": "2027-08-06T00:00:00.000Z"
+  },
+  "quantity_available": 200,
+  "purchase_price": 3000,
+  "created_at": {
+    "$date": "2026-08-06T04:25:47.951Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:25:47.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740d8fab320804d14621d6"
+  },
+  "warehouse_stock_id": 134,
+  "medicine_id": 1006,
+  "batch_number": "AN260025",
+  "expiry_date": {
+    "$date": "2027-08-06T00:00:00.000Z"
+  },
+  "quantity_available": 20,
+  "purchase_price": 6000,
+  "created_at": {
+    "$date": "2026-08-06T04:29:03.102Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:30:26.102Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740f4fab320804d14621dc"
+  },
+  "warehouse_stock_id": 135,
+  "medicine_id": 1006,
+  "batch_number": "AN260026",
+  "expiry_date": {
+    "$date": "2027-10-07T00:00:00.000Z"
+  },
+  "quantity_available": 500,
+  "purchase_price": 400,
+  "created_at": {
+    "$date": "2026-08-06T04:36:31.625Z"
+  },
+  "updated_at": {
+    "$date": "2026-08-06T04:36:31.625Z"
+  }
+}]

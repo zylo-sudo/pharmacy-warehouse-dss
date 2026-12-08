@@ -1,0 +1,198 @@
+[{
+  "_id": {
+    "$oid": "6a67933e5b0d1366bbd7f286"
+  },
+  "receipt_item_id": 1,
+  "receipt_id": 1,
+  "medicine_id": 100,
+  "batch_number": "EE260102",
+  "expiry_date": {
+    "$date": "2027-07-27T00:00:00.000Z"
+  },
+  "quantity_received": 1,
+  "purchase_price": 3000,
+  "line_total": 3000,
+  "created_at": {
+    "$date": "2026-07-27T17:19:58.134Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a709ccc6a053ddbb5902820"
+  },
+  "receipt_item_id": 2,
+  "receipt_id": 2,
+  "medicine_id": 1004,
+  "batch_number": "SC260091",
+  "expiry_date": {
+    "$date": "2027-08-03T00:00:00.000Z"
+  },
+  "quantity_received": 200,
+  "purchase_price": 10000,
+  "line_total": 2000000,
+  "created_at": {
+    "$date": "2026-08-03T13:51:08.021Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b0b6231e8c29cd4828c1"
+  },
+  "receipt_item_id": 3,
+  "receipt_id": 3,
+  "medicine_id": 48,
+  "batch_number": "DB260052",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_received": 36,
+  "purchase_price": 500,
+  "line_total": 18000,
+  "created_at": {
+    "$date": "2026-08-05T03:40:38.389Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b76f8e19f802c658ad08"
+  },
+  "receipt_item_id": 4,
+  "receipt_id": 4,
+  "medicine_id": 1003,
+  "batch_number": "EE260102",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_received": 200,
+  "purchase_price": 6000,
+  "line_total": 1200000,
+  "created_at": {
+    "$date": "2026-08-05T04:09:19.904Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a72b7b28e19f802c658ad0b"
+  },
+  "receipt_item_id": 5,
+  "receipt_id": 5,
+  "medicine_id": 1003,
+  "batch_number": "EE260103",
+  "expiry_date": {
+    "$date": "2026-10-07T00:00:00.000Z"
+  },
+  "quantity_received": 100,
+  "purchase_price": 5500,
+  "line_total": 550000,
+  "created_at": {
+    "$date": "2026-08-05T04:10:26.702Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733fb41271a4f951a26cf9"
+  },
+  "receipt_item_id": 6,
+  "receipt_id": 6,
+  "medicine_id": 1006,
+  "batch_number": "AN260022",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_received": 600,
+  "purchase_price": 5000,
+  "line_total": 3000000,
+  "created_at": {
+    "$date": "2026-08-05T13:50:44.455Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a733fd21271a4f951a26cfc"
+  },
+  "receipt_item_id": 7,
+  "receipt_id": 7,
+  "medicine_id": 1006,
+  "batch_number": "AN260023",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_received": 100,
+  "purchase_price": 5000,
+  "line_total": 500000,
+  "created_at": {
+    "$date": "2026-08-05T13:51:14.736Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a7340131271a4f951a26cff"
+  },
+  "receipt_item_id": 8,
+  "receipt_id": 8,
+  "medicine_id": 11,
+  "batch_number": "AN260024",
+  "expiry_date": {
+    "$date": "2027-08-05T00:00:00.000Z"
+  },
+  "quantity_received": 100,
+  "purchase_price": 6000,
+  "line_total": 600000,
+  "created_at": {
+    "$date": "2026-08-05T13:52:19.369Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740ccbab320804d14621d2"
+  },
+  "receipt_item_id": 9,
+  "receipt_id": 9,
+  "medicine_id": 95,
+  "batch_number": "EE260104",
+  "expiry_date": {
+    "$date": "2027-08-06T00:00:00.000Z"
+  },
+  "quantity_received": 200,
+  "purchase_price": 3000,
+  "line_total": 600000,
+  "created_at": {
+    "$date": "2026-08-06T04:25:47.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740d8fab320804d14621d5"
+  },
+  "receipt_item_id": 10,
+  "receipt_id": 10,
+  "medicine_id": 1006,
+  "batch_number": "AN260025",
+  "expiry_date": {
+    "$date": "2027-08-06T00:00:00.000Z"
+  },
+  "quantity_received": 100,
+  "purchase_price": 6000,
+  "line_total": 600000,
+  "created_at": {
+    "$date": "2026-08-06T04:29:03.102Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a740f4fab320804d14621db"
+  },
+  "receipt_item_id": 11,
+  "receipt_id": 11,
+  "medicine_id": 1006,
+  "batch_number": "AN260026",
+  "expiry_date": {
+    "$date": "2027-10-07T00:00:00.000Z"
+  },
+  "quantity_received": 500,
+  "purchase_price": 400,
+  "line_total": 200000,
+  "created_at": {
+    "$date": "2026-08-06T04:36:31.625Z"
+  }
+}]

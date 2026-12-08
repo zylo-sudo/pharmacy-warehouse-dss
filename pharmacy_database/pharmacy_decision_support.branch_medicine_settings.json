@@ -1,0 +1,195 @@
+[{
+  "_id": {
+    "$oid": "6a6639d83c5d49c45d5a903b"
+  },
+  "medicine_id": 470,
+  "branch_id": 2,
+  "created_at": {
+    "$date": "2026-07-26T16:46:16.604Z"
+  },
+  "minimum_stock": 50,
+  "updated_at": {
+    "$date": "2026-07-26T16:46:16.604Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a663a093c5d49c45d5a903c"
+  },
+  "branch_id": 2,
+  "medicine_id": 30,
+  "created_at": {
+    "$date": "2026-07-26T16:47:05.694Z"
+  },
+  "minimum_stock": 80,
+  "updated_at": {
+    "$date": "2026-07-26T16:47:05.694Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a663a243c5d49c45d5a903d"
+  },
+  "branch_id": 2,
+  "medicine_id": 943,
+  "created_at": {
+    "$date": "2026-07-26T16:47:32.619Z"
+  },
+  "minimum_stock": 80,
+  "updated_at": {
+    "$date": "2026-07-26T16:47:58.740Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a663a8d3c5d49c45d5a903e"
+  },
+  "branch_id": 2,
+  "medicine_id": 31,
+  "created_at": {
+    "$date": "2026-07-26T16:49:17.176Z"
+  },
+  "minimum_stock": 37,
+  "updated_at": {
+    "$date": "2026-07-26T16:49:17.176Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a674abb3c5d49c45d5a903f"
+  },
+  "branch_id": 5,
+  "medicine_id": 339,
+  "created_at": {
+    "$date": "2026-07-27T12:10:35.089Z"
+  },
+  "minimum_stock": 40,
+  "updated_at": {
+    "$date": "2026-07-27T12:10:35.089Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a678c173c5d49c45d5a9040"
+  },
+  "branch_id": 5,
+  "medicine_id": 1003,
+  "created_at": {
+    "$date": "2026-07-27T16:49:27.763Z"
+  },
+  "minimum_stock": 50,
+  "updated_at": {
+    "$date": "2026-07-27T16:49:36.129Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a6794783c5d49c45d5a9041"
+  },
+  "branch_id": 2,
+  "medicine_id": 55,
+  "created_at": {
+    "$date": "2026-07-27T17:25:12.033Z"
+  },
+  "minimum_stock": 20,
+  "updated_at": {
+    "$date": "2026-07-27T17:25:12.033Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a709d80cd9a5131a2cc2ad5"
+  },
+  "medicine_id": 1004,
+  "branch_id": 3,
+  "created_at": {
+    "$date": "2026-08-03T13:54:08.934Z"
+  },
+  "minimum_stock": 20,
+  "updated_at": {
+    "$date": "2026-08-03T13:54:19.119Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a72b7f6cd9a5131a2cc2ad6"
+  },
+  "medicine_id": 1003,
+  "branch_id": 1,
+  "created_at": {
+    "$date": "2026-08-05T04:11:34.602Z"
+  },
+  "minimum_stock": 20,
+  "updated_at": {
+    "$date": "2026-08-05T04:12:21.094Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a72db09cd9a5131a2cc2ad7"
+  },
+  "branch_id": 6,
+  "medicine_id": 1005,
+  "created_at": {
+    "$date": "2026-08-05T06:41:13.116Z"
+  },
+  "minimum_stock": 20,
+  "updated_at": {
+    "$date": "2026-08-05T06:42:52.586Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a72db3ecd9a5131a2cc2ad8"
+  },
+  "branch_id": 6,
+  "medicine_id": 104,
+  "created_at": {
+    "$date": "2026-08-05T06:42:06.311Z"
+  },
+  "minimum_stock": 10,
+  "updated_at": {
+    "$date": "2026-08-05T06:42:52.586Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a740ddccd9a5131a2cc2ad9"
+  },
+  "branch_id": 2,
+  "medicine_id": 1006,
+  "created_at": {
+    "$date": "2026-08-06T04:30:20.004Z"
+  },
+  "minimum_stock": 20,
+  "updated_at": {
+    "$date": "2026-08-06T04:30:26.102Z"
+  },
+  "updated_by": null
+},
+{
+  "_id": {
+    "$oid": "6a740fb8cd9a5131a2cc2ada"
+  },
+  "branch_id": 5,
+  "medicine_id": 1006,
+  "created_at": {
+    "$date": "2026-08-06T04:38:16.805Z"
+  },
+  "minimum_stock": 20,
+  "updated_at": {
+    "$date": "2026-08-06T04:38:23.563Z"
+  },
+  "updated_by": null
+}]
